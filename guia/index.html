@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Guía video denuncia</title>
+<meta name="claude:search" content="Guía en español para hacer un video de denuncia ciudadana desde el celular con ChatGPT o Claude. Trae ocho pasos con mensajes listos para copiar que se llenan con los datos del caso, un cartel que cambia en vivo, ejemplos del video de Segovia y preguntas frecuentes. Estilo de cartel de protesta en amarillo, negro y rojo. También: tutorial, manual, paso a paso, veeduría.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--y:#ffe500;--k:#0b0b0d;--r:#d81a14;--w:#f7f7f4;--bg:light-dark(#fff,#0b0b0d);--ink:light-dark(#0b0b0d,#f3f3f0);--soft:light-dark(#f0f0ec,#1b1b1f);--line:light-dark(#0b0b0d,#55555c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.an{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(46px,7.4vw,88px)}h2{font-size:clamp(38px,5.4vw,62px)}h3{font-size:clamp(27px,3.4vw,36px)}
+p{margin:0 0 14px;max-width:66ch}img,video{display:block;max-width:100%}a{color:inherit;text-underline-offset:3px}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+.yel{background:var(--y) radial-gradient(#0b0b0d1c 2.4px,transparent 2.6px) 0 0/18px 18px;color:var(--k)}
+.red{background:var(--r);color:#fff}.blk{background:var(--k);color:var(--w)}
+button,.btn{font:800 17px/1.2 Archivo,system-ui,sans-serif;min-height:48px;padding:12px 20px;border:3px solid var(--k);background:var(--k);color:var(--y);cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+.btn.b2{background:transparent;color:var(--k)}
+:focus-visible{outline:4px solid var(--r);outline-offset:3px}.red :focus-visible,.blk :focus-visible{outline-color:var(--y)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.75fr);gap:clamp(24px,5vw,72px);align-items:center}
+.hero p{font-size:clamp(18px,1.9vw,22px);margin:20px 0 26px;font-weight:600}.row{display:flex;flex-wrap:wrap;gap:12px}
+.phone{position:relative;width:min(100%,330px);margin:auto;background:var(--k);border-radius:38px;padding:11px;box-shadow:14px 14px 0 #0b0b0d}
+.phone video{width:100%;aspect-ratio:9/16;border-radius:28px;background:var(--y)}
+.phone button{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);white-space:nowrap;background:var(--w);color:var(--k)}
+nav{position:sticky;top:0;z-index:5;background:var(--k);color:var(--w)}
+nav .in{display:flex;gap:4px;overflow-x:auto;padding:0 max(5vw,8px)}
+nav a,nav output{flex:none;padding:15px 12px;font-weight:800;font-size:16px;text-decoration:none}nav output{margin-left:auto;color:var(--y)}
+.ej{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.62fr);gap:18px clamp(18px,4vw,56px);align-items:center;padding:30px 0;border-top:4px solid var(--line)}
+.ej:first-of-type{margin-top:26px}.ej figure{margin:16px 0 0}.ej .doc{border:3px solid var(--k);background:#fff;width:100%}.ej .tv{width:100%;max-width:250px;margin:auto;border:3px solid var(--k)}
+.ej figcaption{font-size:15px;margin-top:6px}.ej p{margin:8px 0 0}
+.caso{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(20px,4vw,56px);align-items:center;margin-top:22px}
+label{display:block;font-weight:800;font-size:16px;margin-bottom:14px}
+input[type=text]{display:block;width:100%;margin-top:5px;padding:12px;font:600 18px Archivo,system-ui,sans-serif;border:3px solid var(--k);border-radius:0;background:#fff;color:#0b0b0d;min-height:50px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px}
+.lam{container-type:inline-size;width:min(100%,290px);margin:auto;border:4px solid var(--k)}
+.lam>div{aspect-ratio:9/16;background:var(--r) radial-gradient(#0b0b0d2b 2px,transparent 2.2px) 0 0/14px 14px;color:var(--w);position:relative;overflow:hidden;text-align:center}
+.lam .n{position:absolute;inset:9% 0 auto;line-height:1}.lam .u{position:absolute;inset:55% 0 auto;font-size:21cqw;line-height:1}
+.lam .f{position:absolute;left:-6%;right:-6%;top:42%;background:var(--y);color:var(--k);font-size:17cqw;line-height:1.35;transform:rotate(-6deg)}
+.lam .c{position:absolute;inset:74% 6% auto;background:var(--k);color:var(--w);font-size:max(13px,5.6cqw);font-weight:800;padding:6px;line-height:1.25}.lam .s{position:absolute;inset:auto 0 4%;font-size:max(13px,5cqw);font-weight:800}
+.seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:3px solid var(--line);margin:0;padding:0;background:var(--soft)}
+.seg label{margin:0;padding:14px;cursor:pointer;font-size:19px;line-height:1.3}.seg small{display:block;font-weight:600;font-size:15px}
+.seg input{position:absolute;opacity:0}.seg label:has(:checked){background:light-dark(var(--k),var(--y));color:light-dark(var(--y),var(--k))}.seg label:has(:focus-visible){outline:4px solid var(--r)}
+body[data-ia=claude] .cg,body[data-ia=chatgpt] .cl{display:none}
+ol.pasos{list-style:none;margin:0;padding:0}
+.pasos>li{display:grid;grid-template-columns:clamp(64px,11vw,150px) minmax(0,1fr);gap:0 clamp(14px,3vw,40px);padding:36px 0;border-top:4px solid var(--line)}
+.pasos .num{font-size:clamp(76px,12vw,160px);line-height:.95;color:light-dark(var(--r),var(--y))}
+.pasos ul,.pasos ol{padding-left:22px;margin:0 0 16px;max-width:64ch}.pasos li li{margin-bottom:8px}.pasos h3{margin-bottom:12px}
+.seg2{background:var(--y);color:var(--k);padding:12px 16px;margin:4px 0 18px;max-width:none;font-weight:600}
+.msg{background:var(--soft);border:3px solid var(--line);margin:0 0 18px}
+.msg header{display:flex;gap:10px;line-height:1.3;justify-content:space-between;align-items:center;padding:10px 10px 10px 16px;border-bottom:3px solid var(--line);font-weight:800}
+.msg pre{margin:0;padding:16px;white-space:pre-wrap;overflow-wrap:break-word;font:400 17px/1.5 Archivo,system-ui,sans-serif}
+.msg button{flex:none;max-width:52%;background:var(--y);color:var(--k);border-color:var(--k)}
+.hecho{display:inline-flex;align-items:center;gap:12px;margin:4px 0 0;min-height:48px;cursor:pointer;font-size:18px}.hecho input{width:30px;height:30px;accent-color:var(--r)}
+.resta{display:grid;width:max-content;max-width:100%;font-size:clamp(30px,7vw,50px);line-height:1.15;text-align:right;margin:6px 0 18px}.resta b{font-weight:400;border-top:6px solid;padding-top:4px}
+details{border-top:3px solid var(--k)}details:last-of-type{border-bottom:3px solid var(--k)}
+summary{cursor:pointer;padding:16px 44px 16px 0;font-weight:800;font-size:20px;line-height:1.3;list-style:none;position:relative}summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:8px;top:6px;font:400 34px/1.2 Anton,Impact,sans-serif}details[open] summary::after{content:"–"}
+.preg{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:24px clamp(20px,5vw,72px);align-items:start}
+.her{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 40px;margin:24px 0 28px;padding:0;list-style:none}.her li{border-top:2px solid #ffffff55;padding:12px 0}.her b{display:block;font-size:20px}
+.blk .btn{background:var(--y);color:var(--k)}.fin{font-size:15px}.fin p{max-width:none;margin:0 0 6px}
+@media(max-width:760px){.hero .in,.caso,.preg{grid-template-columns:minmax(0,1fr)}.phone{width:min(72%,280px)}.ej{grid-template-columns:minmax(0,1fr) minmax(0,.56fr);gap:16px;align-items:start}.ej>div:first-child{display:contents}.ej h3,.ej figure,.ej .doc-p{grid-column:1/-1;margin:0}.ej .txt{grid-column:1;grid-row:3}.ej .tv{grid-column:2;grid-row:3}.pasos>li{grid-template-columns:minmax(0,1fr)}.pasos .num{font-size:84px;margin-bottom:6px}}
+@media(max-width:420px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body data-ia="claude">
+
+<header class="band yel hero"><div class="in">
+  <div>
+    <h1>Haga su video denuncia desde el celular</h1>
+    <p>Don Juan: esta guía lo lleva de unos papeles a un video como el de Segovia, con ChatGPT o Claude en el teléfono. Son ocho pasos, y los mensajes ya están escritos para copiar y pegar.</p>
+    <div class="row"><a class="btn" href="#su-caso">Empezar</a><a class="btn b2" href="#preguntas">Tengo una pregunta</a></div>
+  </div>
+  <div class="phone"><video id="clip" src="img/gancho.mp4" poster="img/gancho.jpg" muted loop playsinline preload="metadata" aria-label="Primeros seis segundos del video de Segovia"></video><button id="oir" type="button">Ver con sonido</button></div>
+</div></header>
+
+<nav aria-label="Secciones"><div class="in"><a href="#ejemplo">El ejemplo</a><a href="#pasos">Paso a paso</a><a href="#preguntas">Preguntas</a><a href="#proyecto">El proyecto</a><output id="cuenta">0 de 8 listos</output></div></nav>
+
+<section class="band" id="ejemplo"><div class="in">
+  <h2>El secreto: un dato del papel, un cartel en la pantalla</h2>
+  <p style="margin-top:16px">Así se armó el video de Segovia. Cada escena sale de una frase escrita en un documento oficial. Primero se muestra el papel y después la misma cifra, enorme.</p>
+  <article class="ej"><div><h3>Compare dos cifras</h3><figure><img class="doc" src="img/papel-oferta.jpg" alt="Recorte de la oferta de Hospimédicos con el valor 33.443.900 resaltado"><figcaption>Oferta de Hospimédicos, p. 1</figcaption></figure><p class="txt">Dos barras, una al lado de la otra. Se entiende hasta sin sonido.</p></div><img class="tv" src="img/barras.jpg" alt="Escena del video: barra de 33 millones junto a barra de 49 millones"></article>
+  <article class="ej"><div><h3>Agrande la palabra clave</h3><figure><img class="doc" src="img/papel-segovia.jpg" alt="Recorte del aviso con la frase MiPymes con domicilio en el Municipio Segovia resaltada"><figcaption>Aviso de limitación municipal, p. 2</figcaption></figure><p class="txt">El párrafo es largo. En la pantalla quedaron dos palabras.</p></div><img class="tv" src="img/solo.jpg" alt="Escena del video: letrero gigante que dice Solo Segovia"></article>
+  <article class="ej"><div><h3>Deje solo un número</h3><figure><img class="doc" src="img/papel-cero.jpg" alt="Tabla de pagos del acta con el valor pagado 0,00 resaltado"><figcaption>Acta de terminación, p. 3</figcaption></figure><p class="txt">Un cero que llena todo el celular dice más que la tabla completa.</p></div><img class="tv" src="img/cero.jpg" alt="Escena del video: cero pesos pagados en letras gigantes"></article>
+  <article class="ej"><div><h3>Ponga frente a frente lo que no cuadra</h3><figure><img class="doc" src="img/papel-numeros.jpg" alt="Dos recortes de la misma acta: uno dice 0041-2026 y el otro 0008-2026"><figcaption>La misma acta, p. 1 y p. 3</figcaption></figure><p class="txt">No hace falta acusar a nadie. Los dos números hablan solos.</p></div><img class="tv" src="img/numeros.jpg" alt="Escena del video: 0008 y 0041 separados por el signo diferente"></article>
+</div></section>
+
+<section class="band yel" id="su-caso"><div class="in">
+  <h2>Escriba su caso una sola vez</h2>
+  <p style="margin-top:12px;font-weight:600">Los mensajes de los pasos se llenan solos con estos datos, y el cartel cambia mientras escribe. Ahora tiene el ejemplo de Segovia. Lo que escriba queda guardado en su teléfono.</p>
+  <div class="caso"><form id="caso">
+    <label for="lugar">Municipio y departamento<input type="text" id="lugar" value="Segovia, Antioquia" autocomplete="off"></label>
+    <label for="compra">Qué se compró<input type="text" id="compra" value="ayudas técnicas para personas con discapacidad" autocomplete="off"></label>
+    <div class="two"><label for="menor">Oferta que no se escogió<input type="text" inputmode="numeric" id="menor" value="33.443.900" autocomplete="off"></label><label for="mayor">Oferta que se aceptó<input type="text" inputmode="numeric" id="mayor" value="48.942.102" autocomplete="off"></label></div>
+    <label for="firma">Quién firma el video<input type="text" id="firma" value="Juan Mira" autocomplete="off"></label>
+    <button type="button" id="volver" class="btn b2">Volver al ejemplo</button>
+  </form>
+  <div class="lam" aria-live="polite"><div><div class="n an" id="pn"></div><div class="f an" id="pf"></div><div class="u an" id="pu"></div><div class="c" id="pc"></div><div class="s" id="ps"></div></div></div></div>
+</div></section>
+
+<section class="band" id="pasos"><div class="in">
+  <h2>Paso a paso</h2>
+  <p style="margin:14px 0">¿Qué aplicación tiene en el celular? Escójala y los pasos cambian.</p>
+  <fieldset class="seg" style="margin-bottom:34px"><label><input type="radio" name="ia" value="chatgpt" id="ia-chatgpt">ChatGPT<small>Le hace carteles fijos</small></label><label><input type="radio" name="ia" value="claude" id="ia-claude" checked>Claude<small>Le hace carteles animados</small></label></fieldset>
+  <ol class="pasos">
+  <li><div class="num an">1</div><div><h3>Junte los papeles</h3>
+    <ul><li>Busque el contrato en <a href="https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&amp;Page=login&amp;Country=CO&amp;SkinName=CCE" target="_blank" rel="noopener">SECOP II</a>, la página pública de contratación. Sirve el nombre de la entidad o el número del proceso.</li>
+    <li>Guarde la oferta aceptada, las otras ofertas, el informe de evaluación y el acta final.</li>
+    <li>Tómele captura a la parte que importa. Anote el nombre del documento y la página.</li>
+    <li>Tape cédulas, teléfonos, direcciones y firmas con el editor de fotos del celular. Hágalo antes de subir nada a la IA.</li></ul>
+    <p class="seg2">En Segovia fueron 17 recortes sacados de 9 documentos.</p><label class="hecho"><input type="checkbox" id="h1">Ya lo hice</label></div></li>
+  <li><div class="num an">2</div><div><h3>Pídale que saque los datos</h3>
+    <ul><li>Abra una conversación nueva, toque el botón <b>+</b> y suba sus capturas o el PDF.</li>
+    <li class="cg">En el plan gratis de ChatGPT puede subir 3 archivos al día. Junte varias páginas en un solo PDF.</li>
+    <li class="cl">En Claude cada archivo puede pesar hasta 30 MB.</li>
+    <li>Pegue este mensaje y envíelo.</li></ul>
+    <div class="msg" data-m="datos"></div><label class="hecho"><input type="checkbox" id="h2">Ya lo hice</label></div></li>
+  <li><div class="num an">3</div><div><h3>Compruebe cada cifra usted mismo</h3>
+    <p>Este paso no se lo deje a la IA, porque se equivoca. Una sola cifra mala le quita fuerza a todo el video.</p>
+    <ul><li>Abra el papel en la página que le dijo y compare número por número.</li><li>Haga la resta en la calculadora del celular.</li><li>Si un dato no está en un documento, sáquelo del video.</li></ul>
+    <div class="resta an" id="resta"></div><label class="hecho"><input type="checkbox" id="h3">Ya lo hice</label></div></li>
+  <li><div class="num an">4</div><div><h3>Escriba el gancho y el guion</h3>
+    <p>El gancho es la primera frase. Si no atrapa, la gente pasa al siguiente video. Empiece por el dato más fuerte, sin saludar.</p>
+    <p class="seg2">El de Segovia: «Esta oferta era quince millones de pesos más barata... y ni siquiera la evaluaron».</p>
+    <div class="msg" data-m="guion"></div>
+    <p>Cuando le guste el guion, pídale que le busque las fallas. Es mejor que las encuentre usted y no la otra parte.</p>
+    <div class="msg" data-m="fallas"></div><label class="hecho"><input type="checkbox" id="h4">Ya lo hice</label></div></li>
+  <li><div class="num an">5</div><div><h3>Grabe la voz</h3>
+    <ul><li><b>Con su propia voz.</b> Use la grabadora del celular en un cuarto callado, con el teléfono a un palmo de la boca. Grabe un párrafo a la vez.</li>
+    <li><b>Con una voz de computador.</b> La del video de Segovia se hizo con ElevenLabs, que tiene aplicación para <a href="https://elevenlabs.io/mobile" target="_blank" rel="noopener">iPhone y Android</a>. El plan gratis trae 10.000 créditos al mes, pide darles crédito y no permite uso comercial.</li></ul>
+    <p>Las voces de computador leen mal las cifras. Pida primero el texto con los números en palabras:</p>
+    <div class="msg" data-m="voz"></div><label class="hecho"><input type="checkbox" id="h5">Ya lo hice</label></div></li>
+  <li><div class="num an">6</div><div><h3>Haga los carteles</h3>
+    <div class="cg"><p>Pida un cartel por mensaje, uno para cada frase fuerte del guion. Cambie solo el texto entre comillas.</p>
+      <div class="msg" data-m="cartel"></div>
+      <ul><li>Si le ofrece escoger la forma de la imagen, elija la vertical.</li><li>Revise cada número del cartel. Si sale mal, pídalo otra vez sin letras y escriba el texto en la aplicación de edición.</li><li>Guarde las imágenes en la galería.</li></ul></div>
+    <div class="cl"><p>Claude le hace una página que se mueve sola. Usted la abre en pantalla completa y graba la pantalla del celular.</p>
+      <div class="msg" data-m="animado"></div>
+      <ol><li>Abra el resultado y mírelo completo una vez. Revise cada cifra.</li><li>Active «No molestar» para que no le salgan mensajes encima.</li><li>Empiece a grabar la pantalla. En iPhone está en el Centro de control y en Android en el panel que baja desde arriba.</li><li>Toque el cartel para que arranque. Al final, detenga la grabación y recorte el comienzo y el final.</li></ol></div>
+    <p>Tenga listas también las capturas de los papeles, con la frase clave marcada en amarillo. Los carteles llaman la atención, pero los papeles son la prueba.</p><label class="hecho"><input type="checkbox" id="h6">Ya lo hice</label></div></li>
+  <li><div class="num an">7</div><div><h3>Arme el video</h3>
+    <p>Use una aplicación de edición. <a href="https://edits.instagram.com" target="_blank" rel="noopener">Edits</a>, de Instagram, exporta sin marca de agua y crea subtítulos. CapCut también sirve, pero los subtítulos automáticos pueden pedirle el plan pago.</p>
+    <ol><li>Ponga primero la voz. Todo lo demás se acomoda a ella.</li><li>Sobre cada frase ponga su papel y después su cartel. Cambie de imagen cada 2 o 3 segundos.</li><li>Agregue los subtítulos automáticos y corrija las cifras y los nombres.</li><li>Ponga la música muy bajita. Si tapa una sola palabra, bájela más.</li><li>Deje libre la parte de abajo. Ahí TikTok e Instagram ponen sus botones.</li></ol>
+    <label class="hecho"><input type="checkbox" id="h7">Ya lo hice</label></div></li>
+  <li><div class="num an">8</div><div><h3>Revise y publique</h3>
+    <ul><li>Mírelo sin sonido. ¿Se entiende?</li><li>Muéstreselo a alguien que no conozca el caso y pídale que se lo cuente.</li><li>Revise por última vez que no se vea ninguna cédula, teléfono ni dirección.</li></ul>
+    <p>Pida el texto para acompañar el video:</p>
+    <div class="msg" data-m="publicar"></div>
+    <p>Después de publicar, fije un comentario con la lista de documentos y páginas.</p><label class="hecho"><input type="checkbox" id="h8">Ya lo hice</label></div></li>
+  </ol>
+</div></section>
+
+<section class="band yel" id="preguntas"><div class="in preg">
+  <div><h2>Preguntas</h2><p style="margin-top:14px;font-weight:600">Toque una pregunta para ver la respuesta. Si no encuentra la suya, hágasela a ChatGPT o a Claude con sus propias palabras.</p></div>
+  <div>
+  <details open><summary>¿Cuál uso, ChatGPT o Claude?</summary><p>Los dos leen documentos y escriben guiones. ChatGPT le hace imágenes fijas para los carteles. Claude le hace carteles animados que usted graba de la pantalla. Empiece con el que ya tenga instalado.</p></details>
+  <details><summary>¿La IA me hace el video completo sola?</summary><p>No desde la conversación normal. OpenAI cerró Sora, su generador de videos, el 26 de abril de 2026, y la ayuda de Claude no incluye video entre los archivos que crea. Por eso el video se arma en una aplicación de edición, como en el paso 7.</p></details>
+  <details><summary>¿Me va a quedar igual al de Segovia?</summary><p>Tendrá la misma estructura: gancho, papel, cartel y cierre. Los efectos serán más sencillos. El de Segovia se hizo en un computador con Claude Code, que escribió las escenas como una página web, y con HyperFrames, que la convirtió en video.</p></details>
+  <details><summary>¿Tengo que pagar algo?</summary><p>Puede empezar gratis. ChatGPT, Claude y ElevenLabs tienen plan gratis con límites. Si llega al límite, espere a que se renueve o siga con la otra aplicación.</p></details>
+  <details><summary>¿Cuánto debe durar?</summary><p>Para empezar, entre 45 y 60 segundos, que son unas 140 palabras. El de Segovia dura 2 minutos y 20 segundos porque muestra 17 recortes. Si tiene mucho material, haga varios videos cortos.</p></details>
+  <details><summary>¿Qué hago si la IA se inventa un dato?</summary><p>Dígale: «Ese dato no está en los documentos. Muéstreme la frase exacta y la página, o quítelo». Si no puede mostrarla, no lo use. Haga siempre el paso 3.</p></details>
+  <details><summary>¿Y si el papel se ve borroso?</summary><p>Tome la foto de día, desde arriba y sin sombra, o descargue el PDF original. No le pida a la IA que «arregle» el documento, porque puede cambiar letras y números.</p></details>
+  <details><summary>¿De dónde saco los documentos si no están en SECOP?</summary><p>Pídalos a la entidad por escrito con un derecho de petición. La <a href="https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=65334" target="_blank" rel="noopener">Ley 1755 de 2015</a> da 10 días para responder cuando se piden documentos o información, y 15 días para las demás peticiones. ChatGPT o Claude le pueden ayudar a redactarlo.</p></details>
+  <details><summary>¿Me pueden demandar por publicar esto?</summary><p>Nadie le puede garantizar que no. Para reducir el riesgo, diga solo lo que muestra el papel: «según el acta, página 3...». No acuse a nadie de un delito, ponga la fecha de los datos y ofrezca espacio para que respondan. Si el video señala a una persona, consulte antes con un abogado o con el consultorio jurídico de una universidad.</p></details>
+  <details><summary>¿Qué datos debo tapar?</summary><p>Cédulas, firmas, teléfonos, correos y direcciones de personas. También los nombres y la salud de quienes reciben las ayudas. Tápelos con un bloque de color sólido, porque un borrón suave a veces se puede leer.</p></details>
+  <details><summary>¿Qué música puedo usar?</summary><p>La que ofrece la misma aplicación donde va a publicar, o música libre que solo pide crédito. En el de Segovia se usó <a href="https://www.scottbuckley.com.au/library/emergent" target="_blank" rel="noopener">«Emergent», de Scott Buckley</a>. Una canción famosa puede hacer que le quiten el sonido o el video.</p></details>
+  <details><summary>¿Cómo lo mando por WhatsApp sin que se dañe?</summary><p>Mándelo como documento y no como video, porque así WhatsApp no le baja la calidad. Mande también el enlace de TikTok, Facebook o Instagram.</p></details>
+  <details><summary>Además del video, ¿dónde pongo la denuncia?</summary><p>La <a href="https://www.contraloria.gov.co/es/web/guest/atencion-al-ciudadano/denuncias-y-otras-solicitudes-pqrd" target="_blank" rel="noopener">Contraloría General</a> recibe denuncias gratis por internet y en las líneas 199 y 01 8000 910060. Atiende casos con recursos de la Nación. Si la plata es del municipio o del departamento, pregunte en la contraloría territorial o en la personería.</p></details>
+  </div>
+</div></section>
+
+<section class="band blk" id="proyecto"><div class="in">
+  <h2>El proyecto de Segovia, por dentro</h2>
+  <p style="margin-top:14px">En GitHub están el video, el guion, la voz por partes, las escenas y los programas que se usaron. Quien sepa de computadores puede cambiarle los datos y sacar otro video.</p>
+  <ul class="her"><li><b>Claude Code</b>Escribió las escenas y los programas</li><li><b>HyperFrames</b>Convierte la página animada en video</li><li><b>GSAP</b>Mueve los textos, los sellos y los papeles</li><li><b>ElevenLabs</b>Hizo la voz</li><li><b>Whisper</b>Midió en qué segundo se dice cada palabra</li><li><b>FFmpeg y Python</b>Mezclaron el sonido y prepararon las imágenes</li></ul>
+  <a class="btn" href="https://github.com/TheChairNerd/denuncia-ciudadana-video" target="_blank" rel="noopener">Abrir el proyecto en GitHub</a>
+  <p style="margin-top:16px;font-size:16px">Si le sale «404», el proyecto está en privado. Pídale acceso a la persona que le mandó esta guía.</p>
+</div></section>
+
+<footer class="band red fin" style="padding-block:28px"><div class="in"><p><b>Datos de las aplicaciones revisados el 26 de diciembre de 2026.</b> Los planes y los límites cambian. Fuentes: ayuda de OpenAI, ayuda de Claude, ElevenLabs, Edits, Función Pública y Contraloría General.</p><p>Música del video: «Emergent», de Scott Buckley, CC BY 4.0. Esta guía no reemplaza la asesoría de un abogado.</p></div></footer>
+
+<script>{
+const $=i=>document.getElementById(i),all=s=>[...document.querySelectorAll(s)];
+const leer=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},guardar=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+const campos=['lugar','compra','menor','mayor','firma'],ejemplo=Object.fromEntries(campos.map(i=>[i,$(i).value]));
+const num=s=>Number(String(s).replace(/\D/g,'').slice(0,13)),pesos=n=>'$'+String(n).replace(/\B(?=(\d{3})+$)/g,'.');
+const titulos={datos:'Mensaje para sacar los datos',guion:'Mensaje para el guion',fallas:'Mensaje para buscar fallas',voz:'Mensaje para el texto de la voz',cartel:'Mensaje para un cartel',animado:'Mensaje para los carteles animados',publicar:'Mensaje para la publicación'};
+const datos=()=>{const v=Object.fromEntries(campos.map(i=>[i,$(i).value.trim()||ejemplo[i]])),a=num(v.menor),b=num(v.mayor),d=Math.abs(b-a);
+  const [n,u]=d>=1e6?[Math.floor(d/1e6),Math.floor(d/1e6)===1?'millón':'millones']:d>=1e3?[Math.floor(d/1e3),'mil pesos']:[d,'pesos'];
+  return{...v,a,b,d,n,u,tipo:b>a?'más barata':b<a?'más cara':'mismo precio'}};
+const textos=x=>({
+datos:`Le adjunto documentos públicos de un contrato de ${x.lugar} sobre ${x.compra}.
+
+Léalos completos y hágame una tabla con cuatro columnas: el dato, la frase exacta entre comillas, el nombre del documento y el número de página.
+
+Reglas:
+- Use solo lo que está escrito en los documentos.
+- Si algo no se lee o no aparece, escriba «NO SE LEE». No lo adivine.
+- Copie las cifras con todos sus números.
+
+Al final dígame cuáles son los 5 datos más fuertes para un video y por qué.`,
+guion:`Con los datos de la tabla, escriba el guion de un video vertical de 45 a 60 segundos sobre ${x.compra} en ${x.lugar}.
+
+Datos principales:
+- Oferta que no se escogió: ${pesos(x.a)}
+- Oferta que se aceptó: ${pesos(x.b)}
+- Diferencia: ${pesos(x.d)}
+
+Primero deme 5 ganchos de menos de 15 palabras. Que empiecen por el dato más fuerte y den ganas de seguir viendo.
+
+Después escriba el guion con el mejor gancho:
+- Unas 140 palabras, con frases cortas y en español sencillo de Colombia.
+- Después de cada frase ponga entre paréntesis el documento y la página que la prueban.
+- No acuse a nadie. No use palabras como «robo» o «corrupción». Solo cuente lo que dicen los papeles.
+- Termine con una frase sobre las personas afectadas y la firma: ${x.firma}.`,
+fallas:`Ahora lea el guion como si usted defendiera a la entidad y quisiera tumbarlo.
+
+Dígame:
+1. Qué frase no está probada por los documentos.
+2. Qué cifra no coincide con el papel.
+3. Qué frase suena a acusación y cómo decirla de forma neutral.
+4. Qué respuesta podría dar la entidad y qué dicen los documentos sobre eso.
+
+Después deme el guion corregido.`,
+voz:`Pase el guion a un texto para leer en voz alta:
+- Escriba todos los números, fechas y años en palabras.
+- Quite los paréntesis y las fuentes.
+- Ponga puntos suspensivos donde deba hacer una pausa.
+- Separe cada escena con una línea en blanco.
+- No cambie ningún dato.`,
+cartel:`Hágame una imagen vertical, de 9 de ancho por 16 de alto, para un video de celular.
+
+Estilo: cartel de protesta impreso, fondo amarillo fuerte, letras negras muy gruesas y altas, una franja roja inclinada. Sin sombras ni degradados.
+
+Texto grande: «${x.n} ${x.u.toUpperCase()}»
+Texto en la franja roja: «${x.tipo.toUpperCase()}»
+
+Escriba el texto exactamente así, sin agregar nada más. No ponga escudos, logotipos, caras ni personas. Deje vacía la cuarta parte de abajo para los subtítulos.`,
+animado:`Hágame un artefacto: una página web animada para grabarla con la pantalla del celular.
+
+Forma: vertical, que llene toda la pantalla, sin menús ni botones. Empieza cuando yo toque la pantalla y pasa sola de una escena a otra. Cada escena dura 3 segundos.
+
+Estilo: cartel de protesta. Amarillo fuerte, negro, blanco y rojo. Letras muy gruesas y altas. Las cifras entran con golpe, los sellos caen girando y cada escena cambia de color. Deje vacía la cuarta parte de abajo para los subtítulos.
+
+Escenas:
+1. «${x.n} ${x.u.toUpperCase()}» y encima una franja que dice «${x.tipo.toUpperCase()}»
+2. «${x.lugar.toUpperCase()}» y debajo «${x.compra}»
+3. Dos barras que crecen: ${pesos(x.a)} (no se escogió) y ${pesos(x.b)} (aceptada)
+4. «LA DIFERENCIA» y la cifra completa: ${pesos(x.d)}
+5. «CUENTAS CLARAS» y la firma: ${x.firma}
+
+Use exactamente estas cifras y textos. No agregue escudos, logotipos ni datos nuevos.`,
+publicar:`Escriba el texto para publicar este video sobre ${x.compra} en ${x.lugar}:
+- 3 títulos cortos para escoger.
+- Una descripción de menos de 300 letras, sin acusar a nadie.
+- La lista de documentos con su página, para fijarla como comentario.
+- 5 etiquetas, incluido el nombre del municipio.
+- Una pregunta al final para que la gente comente.
+- El crédito de la música y de la voz, si lo piden.`});
+all('.msg').forEach(m=>{const k=m.dataset.m;m.innerHTML=`<header><span>${titulos[k]}</span><button type="button">Copiar</button></header><pre tabindex="0"></pre>`;
+  const b=m.querySelector('button'),p=m.querySelector('pre');let t;
+  b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(p.textContent);b.textContent='Copiado'}catch{getSelection().selectAllChildren(p);b.textContent='Seleccionado: cópielo'}clearTimeout(t);t=setTimeout(()=>b.textContent='Copiar',2600)})});
+const pintar=()=>{const x=datos(),t=textos(x);all('.msg').forEach(m=>m.querySelector('pre').textContent=t[m.dataset.m]);
+  const n=String(x.n);$('pn').textContent=n;$('pn').style.fontSize=[0,68,62,47,36][n.length]?[0,68,62,47,36][n.length]+'cqw':'22cqw';$('pn').style.top=n.length>2?'14%':'7%';
+  $('pu').textContent=x.u;$('pf').textContent=x.tipo;$('pc').textContent='Diferencia: '+pesos(x.d);$('ps').textContent=x.firma;
+  const [g,c]=[Math.max(x.a,x.b),Math.min(x.a,x.b)];$('resta').innerHTML=`<span>${pesos(g)}</span><span>− ${pesos(c)}</span><b>${pesos(x.d)}</b>`};
+const g=leer('guia-caso',{});campos.forEach(i=>{if(typeof g[i]==='string')$(i).value=g[i];$(i).addEventListener('input',()=>{pintar();guardar('guia-caso',Object.fromEntries(campos.map(k=>[k,$(k).value])))})});
+['menor','mayor'].forEach(i=>$(i).addEventListener('change',()=>{const n=num($(i).value);if(n)$(i).value=pesos(n).slice(1)}));
+$('caso').addEventListener('submit',e=>e.preventDefault());$('volver').addEventListener('click',()=>{campos.forEach(i=>$(i).value=ejemplo[i]);guardar('guia-caso',{});pintar()});
+const poner=v=>{document.body.dataset.ia=v;$('ia-'+v).checked=true};if(['chatgpt','claude'].includes(leer('guia-ia')))poner(leer('guia-ia'));
+all('[name=ia]').forEach(r=>r.addEventListener('change',()=>{poner(r.value);guardar('guia-ia',r.value)}));
+const hechos=leer('guia-listos',[]),cajas=all('.hecho input'),contar=()=>$('cuenta').textContent=`${cajas.filter(c=>c.checked).length} de 8 listos`;
+cajas.forEach(c=>{c.checked=hechos.includes(c.id);c.addEventListener('change',()=>{guardar('guia-listos',cajas.filter(k=>k.checked).map(k=>k.id));contar()})});
+const v=$('clip'),o=$('oir');if(!matchMedia('(prefers-reduced-motion:reduce)').matches)v.play().catch(()=>{});
+o.addEventListener('click',()=>{if(v.muted){v.muted=false;v.currentTime=0;v.play().catch(()=>{});o.textContent='Quitar sonido'}else{v.muted=true;o.textContent='Ver con sonido'}});
+pintar();contar();
+}</script>
+</body>
+</html>
