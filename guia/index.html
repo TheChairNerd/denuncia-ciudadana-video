@@ -3,7 +3,9 @@
 <head>
 <meta charset="utf-8">
 <title>Guía video denuncia</title>
-<meta name="claude:search" content="Guía en español para hacer un video de denuncia ciudadana desde el celular con ChatGPT o Claude. Trae ocho pasos con mensajes listos para copiar que se llenan con los datos del caso, un cartel que cambia en vivo, ejemplos del video de Segovia y preguntas frecuentes. Estilo de cartel de protesta en amarillo, negro y rojo. También: tutorial, manual, paso a paso, veeduría.">
+<meta name="claude:search" content="Guía en español para hacer un video de denuncia ciudadana desde el celular con ChatGPT o Claude. Trae ocho pasos con mensajes listos para copiar que se llenan con los datos del caso, un cartel que cambia en vivo, ejemplos del video de Segovia y preguntas frecuentes. Estilo de cartel de protesta en amarillo, negro y rojo. También explica cómo descargar el proyecto y reutilizarlo en un computador. Tutorial, manual, veeduría.">
+<meta name="description" content="Ocho pasos para hacer un video de denuncia ciudadana desde el celular con ChatGPT o Claude, con mensajes listos para copiar.">
+<meta property="og:title" content="Haga su video denuncia desde el celular"><meta property="og:description" content="Ocho pasos, mensajes listos para copiar y el proyecto completo para descargar."><meta property="og:type" content="website"><meta property="og:url" content="https://www.badplacetowork.com/juanmv/"><meta property="og:image" content="https://www.badplacetowork.com/juanmv/img/compartir.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;800&display=swap">
 <style>
@@ -61,8 +63,9 @@ summary{cursor:pointer;padding:16px 44px 16px 0;font-weight:800;font-size:20px;l
 summary::after{content:"+";position:absolute;right:8px;top:6px;font:400 34px/1.2 Anton,Impact,sans-serif}details[open] summary::after{content:"–"}
 .preg{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:24px clamp(20px,5vw,72px);align-items:start}
 .her{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 40px;margin:24px 0 28px;padding:0;list-style:none}.her li{border-top:2px solid #ffffff55;padding:12px 0}.her b{display:block;font-size:20px}
-.blk .btn{background:var(--y);color:var(--k)}.fin{font-size:15px}.fin p{max-width:none;margin:0 0 6px}
+.blk .btn{background:var(--y);color:var(--k)}.blk .btn.b2{background:transparent;color:var(--w);border-color:var(--w)}.cod pre{font-family:ui-monospace,Consolas,Menlo,monospace}.don{list-style:none;padding:0!important;max-width:none!important;border-bottom:2px solid var(--line)}.don li{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:4px 20px;border-top:2px solid var(--line);padding:10px 0;margin:0!important}.don code,.pasos code{font:600 16px/1.45 ui-monospace,Consolas,Menlo,monospace;overflow-wrap:anywhere}.pasos h4{font-size:20px;line-height:1.3;margin:22px 0 8px}.fin{font-size:15px}.fin p{max-width:none;margin:0 0 6px}
 @media(max-width:760px){.hero .in,.caso,.preg{grid-template-columns:minmax(0,1fr)}.phone{width:min(72%,280px)}.ej{grid-template-columns:minmax(0,1fr) minmax(0,.56fr);gap:16px;align-items:start}.ej>div:first-child{display:contents}.ej h3,.ej figure,.ej .doc-p{grid-column:1/-1;margin:0}.ej .txt{grid-column:1;grid-row:3}.ej .tv{grid-column:2;grid-row:3}.pasos>li{grid-template-columns:minmax(0,1fr)}.pasos .num{font-size:84px;margin-bottom:6px}}
+@media(max-width:560px){.don li{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:420px){.two{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -78,7 +81,7 @@ summary::after{content:"+";position:absolute;right:8px;top:6px;font:400 34px/1.2
   <div class="phone"><video id="clip" src="img/gancho.mp4" poster="img/gancho.jpg" muted loop playsinline preload="metadata" aria-label="Primeros seis segundos del video de Segovia"></video><button id="oir" type="button">Ver con sonido</button></div>
 </div></header>
 
-<nav aria-label="Secciones"><div class="in"><a href="#ejemplo">El ejemplo</a><a href="#pasos">Paso a paso</a><a href="#preguntas">Preguntas</a><a href="#proyecto">El proyecto</a><output id="cuenta">0 de 8 listos</output></div></nav>
+<nav aria-label="Secciones"><div class="in"><a href="#ejemplo">El ejemplo</a><a href="#pasos">Paso a paso</a><a href="#preguntas">Preguntas</a><a href="#proyecto">El proyecto</a><a href="#descargar">Descargar</a><output id="cuenta">0 de 8 listos</output></div></nav>
 
 <section class="band" id="ejemplo"><div class="in">
   <h2>El secreto: un dato del papel, un cartel en la pantalla</h2>
@@ -159,7 +162,7 @@ summary::after{content:"+";position:absolute;right:8px;top:6px;font:400 34px/1.2
   <div>
   <details open><summary>¿Cuál uso, ChatGPT o Claude?</summary><p>Los dos leen documentos y escriben guiones. ChatGPT le hace imágenes fijas para los carteles. Claude le hace carteles animados que usted graba de la pantalla. Empiece con el que ya tenga instalado.</p></details>
   <details><summary>¿La IA me hace el video completo sola?</summary><p>No desde la conversación normal. OpenAI cerró Sora, su generador de videos, el 26 de abril de 2026, y la ayuda de Claude no incluye video entre los archivos que crea. Por eso el video se arma en una aplicación de edición, como en el paso 7.</p></details>
-  <details><summary>¿Me va a quedar igual al de Segovia?</summary><p>Tendrá la misma estructura: gancho, papel, cartel y cierre. Los efectos serán más sencillos. El de Segovia se hizo en un computador con Claude Code, que escribió las escenas como una página web, y con HyperFrames, que la convirtió en video.</p></details>
+  <details><summary>¿Me va a quedar igual al de Segovia?</summary><p>Tendrá la misma estructura: gancho, papel, cartel y cierre. Los efectos serán más sencillos. El de Segovia se hizo en un computador con Claude Code, que escribió las escenas como una página web, y con HyperFrames, que la convirtió en video. Si tiene un computador, puede <a href="#descargar">descargar ese proyecto</a> y usarlo para su caso.</p></details>
   <details><summary>¿Tengo que pagar algo?</summary><p>Puede empezar gratis. ChatGPT, Claude y ElevenLabs tienen plan gratis con límites. Si llega al límite, espere a que se renueve o siga con la otra aplicación.</p></details>
   <details><summary>¿Cuánto debe durar?</summary><p>Para empezar, entre 45 y 60 segundos, que son unas 140 palabras. El de Segovia dura 2 minutos y 20 segundos porque muestra 17 recortes. Si tiene mucho material, haga varios videos cortos.</p></details>
   <details><summary>¿Qué hago si la IA se inventa un dato?</summary><p>Dígale: «Ese dato no está en los documentos. Muéstreme la frase exacta y la página, o quítelo». Si no puede mostrarla, no lo use. Haga siempre el paso 3.</p></details>
@@ -175,10 +178,40 @@ summary::after{content:"+";position:absolute;right:8px;top:6px;font:400 34px/1.2
 
 <section class="band blk" id="proyecto"><div class="in">
   <h2>El proyecto de Segovia, por dentro</h2>
-  <p style="margin-top:14px">En GitHub están el video, el guion, la voz por partes, las escenas y los programas que se usaron. Quien sepa de computadores puede cambiarle los datos y sacar otro video.</p>
+  <p style="margin-top:14px">En GitHub están el video, el guion, la voz por partes, las escenas y los programas que se usaron.</p>
   <ul class="her"><li><b>Claude Code</b>Escribió las escenas y los programas</li><li><b>HyperFrames</b>Convierte la página animada en video</li><li><b>GSAP</b>Mueve los textos, los sellos y los papeles</li><li><b>ElevenLabs</b>Hizo la voz</li><li><b>Whisper</b>Midió en qué segundo se dice cada palabra</li><li><b>FFmpeg y Python</b>Mezclaron el sonido y prepararon las imágenes</li></ul>
-  <a class="btn" href="https://github.com/TheChairNerd/denuncia-ciudadana-video" target="_blank" rel="noopener">Abrir el proyecto en GitHub</a>
-  <p style="margin-top:16px;font-size:16px">Si le sale «404», el proyecto está en privado. Pídale acceso a la persona que le mandó esta guía.</p>
+  <div class="row"><a class="btn" href="https://github.com/TheChairNerd/denuncia-ciudadana-video" target="_blank" rel="noopener">Ver el proyecto en GitHub</a><a class="btn b2" href="#descargar">Usarlo para otro video</a></div>
+</div></section>
+
+<section class="band" id="descargar"><div class="in">
+  <h2>Descargue el proyecto y haga otro video</h2>
+  <p style="margin:16px 0 30px"><b>Esta parte se hace en un computador, no en el celular.</b> El proyecto trae las escenas, los sellos, los golpes y los sonidos del video de Segovia. Usted le cambia el caso y saca un video nuevo con el mismo estilo.</p>
+  <ol class="pasos">
+  <li><div class="num an">1</div><div><h3>Baje el proyecto</h3>
+    <p><a class="btn" style="background:var(--y);color:var(--k)" href="https://github.com/TheChairNerd/denuncia-ciudadana-video/archive/refs/heads/main.zip">Descargar el ZIP (74 MB)</a></p>
+    <p>También puede entrar a <a href="https://github.com/TheChairNerd/denuncia-ciudadana-video" target="_blank" rel="noopener">la página del proyecto</a>, tocar el botón verde «Code» y escoger «Download ZIP». No necesita cuenta.</p>
+    <p>Descomprima el archivo en un lugar fácil de encontrar, como el Escritorio.</p></div></li>
+  <li><div class="num an">2</div><div><h3>Instale lo que necesita</h3>
+    <ul><li><a href="https://nodejs.org" target="_blank" rel="noopener">Node.js</a>, versión 22.19 o más nueva.</li><li><a href="https://ffmpeg.org/download.html" target="_blank" rel="noopener">FFmpeg</a>, que arma el archivo de video.</li><li><a href="https://www.python.org/downloads/" target="_blank" rel="noopener">Python</a>, para cambiar la voz, los subtítulos o la música.</li></ul>
+    <p>En Windows puede instalar los tres con estos comandos. Si dice que no reconoce <code>winget</code>, descárguelos de los enlaces de arriba. Después cierre la terminal y ábrala otra vez.</p>
+    <div class="msg cod" data-m="instalar"></div></div></li>
+  <li><div class="num an">3</div><div><h3>Pruebe que funciona</h3>
+    <p>Entre a la carpeta del proyecto. En Windows, haga clic derecho en un espacio vacío y escoja «Abrir en Terminal». Escriba:</p>
+    <div class="msg cod" data-m="probar"></div>
+    <p>Al terminar queda un video de 6 segundos en <code>temporal/prueba.mp4</code>. La primera vez tarda más, porque descarga un navegador para dibujar las escenas.</p>
+    <p>Si Windows dice que la ejecución de scripts está deshabilitada, escriba <code>npm.cmd</code> donde dice <code>npm</code>.</p></div></li>
+  <li><div class="num an">4</div><div><h3>Cambie el caso</h3>
+    <h4>Con Claude Code, lo más fácil</h4>
+    <ul><li>Cree dentro del proyecto una carpeta llamada <code>caso-nuevo</code>. Ponga ahí los documentos, el guion aprobado y la voz.</li><li>Escriba <a href="#su-caso">su caso en el formulario</a> de esta página, para que el mensaje salga con sus datos y no con los de Segovia.</li><li>Abra la carpeta del proyecto en Claude Code y pegue el mensaje. Claude Code pide un plan pago.</li></ul>
+    <div class="msg" data-m="reusar"></div>
+    <h4>A mano, si sabe programar</h4>
+    <ul class="don"><li><b>Textos, cifras y carteles</b><code>video/escenas_a.js, escenas_b.js, escenas_c.js</code></li><li><b>Recortes de los documentos</b><code>video/assets/docs/ y docs.json</code></li><li><b>Voz, un clip por escena</b><code>audio/</code></li><li><b>Segundo de cada palabra</b><code>tiempos-palabras/</code></li><li><b>Texto de los subtítulos</b><code>herramientas/subtitulos.py, lista CAP</code></li><li><b>Duración del video</b><code>video/index.html, data-duration</code></li><li><b>Música</b><code>temporal/music/</code></li></ul>
+    <p>Los comandos para rehacer los subtítulos y el sonido están en el <a href="https://github.com/TheChairNerd/denuncia-ciudadana-video#readme" target="_blank" rel="noopener">README del proyecto</a>.</p></div></li>
+  <li><div class="num an">5</div><div><h3>Exporte el video</h3>
+    <div class="msg cod" data-m="exportar"></div>
+    <p>El video queda en <code>temporal/video.mp4</code>. El de Segovia, de 2:20, tardó cerca de un minuto en un computador rápido. En uno sencillo tarda más.</p>
+    <p>Antes de publicar, mírelo completo y compare cada cifra con el papel. Busque también que no haya quedado ningún dato de Segovia. Si usa la misma música, ponga su crédito.</p></div></li>
+  </ol>
 </div></section>
 
 <footer class="band red fin" style="padding-block:28px"><div class="in"><p><b>Datos de las aplicaciones revisados el 26 de diciembre de 2026.</b> Los planes y los límites cambian. Fuentes: ayuda de OpenAI, ayuda de Claude, ElevenLabs, Edits, Función Pública y Contraloría General.</p><p>Música del video: «Emergent», de Scott Buckley, CC BY 4.0. Esta guía no reemplaza la asesoría de un abogado.</p></div></footer>
@@ -188,7 +221,7 @@ const $=i=>document.getElementById(i),all=s=>[...document.querySelectorAll(s)];
 const leer=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},guardar=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
 const campos=['lugar','compra','menor','mayor','firma'],ejemplo=Object.fromEntries(campos.map(i=>[i,$(i).value]));
 const num=s=>Number(String(s).replace(/\D/g,'').slice(0,13)),pesos=n=>'$'+String(n).replace(/\B(?=(\d{3})+$)/g,'.');
-const titulos={datos:'Mensaje para sacar los datos',guion:'Mensaje para el guion',fallas:'Mensaje para buscar fallas',voz:'Mensaje para el texto de la voz',cartel:'Mensaje para un cartel',animado:'Mensaje para los carteles animados',publicar:'Mensaje para la publicación'};
+const titulos={datos:'Mensaje para sacar los datos',guion:'Mensaje para el guion',fallas:'Mensaje para buscar fallas',voz:'Mensaje para el texto de la voz',cartel:'Mensaje para un cartel',animado:'Mensaje para los carteles animados',publicar:'Mensaje para la publicación',instalar:'Instalar en Windows',probar:'Probar',exportar:'Exportar',reusar:'Mensaje para Claude Code'};
 const datos=()=>{const v=Object.fromEntries(campos.map(i=>[i,$(i).value.trim()||ejemplo[i]])),a=num(v.menor),b=num(v.mayor),d=Math.abs(b-a);
   const [n,u]=d>=1e6?[Math.floor(d/1e6),Math.floor(d/1e6)===1?'millón':'millones']:d>=1e3?[Math.floor(d/1e3),'mil pesos']:[d,'pesos'];
   return{...v,a,b,d,n,u,tipo:b>a?'más barata':b<a?'más cara':'mismo precio'}};
@@ -260,7 +293,32 @@ publicar:`Escriba el texto para publicar este video sobre ${x.compra} en ${x.lug
 - La lista de documentos con su página, para fijarla como comentario.
 - 5 etiquetas, incluido el nombre del municipio.
 - Una pregunta al final para que la gente comente.
-- El crédito de la música y de la voz, si lo piden.`});
+- El crédito de la música y de la voz, si lo piden.`,
+instalar:`winget install OpenJS.NodeJS.LTS
+winget install Gyan.FFmpeg
+winget install Python.Python.3.12`,
+probar:`npm install
+npm run prueba`,
+exportar:`npm run exportar`,
+reusar:`Este proyecto hizo un video vertical de denuncia sobre un contrato de Segovia, Antioquia. Quiero usarlo para mi caso: ${x.compra}, en ${x.lugar}.
+
+Lea primero README.md y la carpeta video/. Mis documentos, el guion y la voz están en caso-nuevo/.
+
+Datos principales, que debe comprobar en los documentos:
+- Oferta que no se escogió: ${pesos(x.a)}
+- Oferta que se aceptó: ${pesos(x.b)}
+- Firma: ${x.firma}
+
+Haga esto en orden:
+1. Saque las cifras de mis documentos, con la página de cada una. Muéstremelas en una tabla y espere mi aprobación.
+2. Guarde una copia de video/ en video-segovia/ y trabaje en video/.
+3. Quite los textos, cifras, nombres y documentos del caso original. No deje ninguno.
+4. Mantenga el estilo: colores, letras, sellos, marcador amarillo y golpes con la voz.
+5. Mida el tiempo de cada palabra con Whisper. Rehaga los subtítulos y la mezcla de sonido, y ajuste la duración total.
+6. Muéstreme imágenes de cada escena antes de exportar.
+7. Exporte con «npm run exportar» y compare cada cifra del video con los documentos.
+
+No acuse a nadie de un delito ni agregue datos que no estén en los documentos. Tape cédulas, firmas, teléfonos y direcciones.`});
 all('.msg').forEach(m=>{const k=m.dataset.m;m.innerHTML=`<header><span>${titulos[k]}</span><button type="button">Copiar</button></header><pre tabindex="0"></pre>`;
   const b=m.querySelector('button'),p=m.querySelector('pre');let t;
   b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(p.textContent);b.textContent='Copiado'}catch{getSelection().selectAllChildren(p);b.textContent='Seleccionado: cópielo'}clearTimeout(t);t=setTimeout(()=>b.textContent='Copiar',2600)})});

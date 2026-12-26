@@ -2,7 +2,7 @@
 
 Video vertical de 2:20 sobre el proceso de contratación SSBS-MINIMA-0041-2026, de Segovia, Antioquia. Muestra los documentos, resalta la frase clave cuando la voz la dice y pone la cifra en grande.
 
-**[Ver el video](pelicula/Ayudas_tecnicas_Segovia.mp4)** · **[Guion](guiones/Guion_voz_completo.txt)** · **[Guía para hacer uno desde el celular](guia/)**
+**[Ver el video](pelicula/Ayudas_tecnicas_Segovia.mp4)** · **[Guion](guiones/Guion_voz_completo.txt)** · **[Guía para hacer uno desde el celular](https://www.badplacetowork.com/juanmv/)**
 
 ## Qué hay en cada carpeta
 
@@ -25,27 +25,57 @@ Video vertical de 2:20 sobre el proceso de contratación SSBS-MINIMA-0041-2026, 
 - **Whisper** (whisper.cpp) midió en qué momento se dice cada palabra.
 - **FFmpeg** y **Python** (NumPy, Pillow) hicieron la mezcla de sonido y las imágenes.
 
-## Exportar el video en un computador
+## Descargarlo y probarlo
 
-Necesita [Node.js](https://nodejs.org) y [FFmpeg](https://ffmpeg.org).
+1. Baje el [ZIP](https://github.com/TheChairNerd/denuncia-ciudadana-video/archive/refs/heads/main.zip) y descomprímalo, o clone el repositorio.
+2. Instale [Node.js](https://nodejs.org) 22.19 o más nuevo y [FFmpeg](https://ffmpeg.org). Para cambiar la voz, los subtítulos o la música también necesita [Python](https://www.python.org) con `pip install numpy pillow`.
+3. Abra una terminal en la carpeta y ejecute:
 
 ```
 npm install
-npm run ver
 npm run prueba
-npm run exportar
 ```
 
-`ver` abre la vista previa, `prueba` exporta los primeros 6 segundos y `exportar` hace el video completo en `temporal/video.mp4`.
+Queda un video de 6 segundos en `temporal/prueba.mp4`. La primera vez descarga un navegador para dibujar las escenas. Si PowerShell bloquea los scripts, use `npm.cmd` en vez de `npm`.
 
-## Cambiarlo para otro caso
+| Comando | Qué hace |
+|---|---|
+| `npm run ver` | Abre la vista previa |
+| `npm run prueba` | Exporta los primeros 6 segundos |
+| `npm run exportar` | Exporta el video completo en `temporal/video.mp4` |
 
-1. Cambie los textos y las cifras en `video/escenas_a.js`, `escenas_b.js` y `escenas_c.js`.
-2. Ponga los recortes nuevos en `video/assets/docs/`. En `docs.json` va la posición de cada resaltado.
-3. Ponga la voz nueva en `audio/`, mida las palabras con Whisper y ejecute `python herramientas/subtitulos.py tiempos-palabras audio/tiempos.json video`.
-4. Guarde la música en `temporal/music/sb_emergent.mp3`. Después ejecute `bash herramientas/leer_efectos.sh` y `python herramientas/mezclar_audio.py temporal .`
+## Usarlo para otro caso
 
-`cortar_voz.py` y `limpiar_documentos.py` están hechos a la medida de este caso: tienen los nombres de los clips y las posiciones de los recortes escritos adentro.
+**Con Claude Code.** Ponga sus documentos, el guion y la voz en una carpeta `caso-nuevo/` y abra el proyecto. En la [guía](https://www.badplacetowork.com/juanmv/#descargar) hay un mensaje listo para copiar.
+
+**A mano:**
+
+1. **Textos, cifras y carteles:** `video/escenas_a.js`, `escenas_b.js` y `escenas_c.js`.
+2. **Documentos:** ponga los recortes en `video/assets/docs/`. En `docs.json` van el tamaño y la posición de cada resaltado, en proporción de 0 a 1.
+3. **Voz:** un clip WAV mono de 48 kHz por escena en `audio/`, numerados desde `00_`. En `audio/tiempos.json` va el segundo en que empieza cada frase.
+4. **Tiempo de cada palabra:** con [whisper.cpp](https://github.com/ggml-org/whisper.cpp) y el modelo large-v3-turbo, para cada clip convertido a 16 kHz:
+
+   ```
+   whisper-cli -m ggml-large-v3-turbo-q5_0.bin -l es -dtw large.v3.turbo -nfa -ojf -of tiempos-palabras/00_gancho.wav -f 00_gancho_16k.wav
+   ```
+
+5. **Subtítulos:** cambie la lista `CAP` al comienzo de `herramientas/subtitulos.py`. `/` separa los grupos, `*` resalta una palabra y `_` salta una. Después:
+
+   ```
+   python herramientas/subtitulos.py tiempos-palabras audio/tiempos.json video
+   ```
+
+6. **Duración:** el programa anterior la muestra como `dur`. Póngala en los dos `data-duration` de `video/index.html`.
+7. **Sonido:** guarde la música en `temporal/music/sb_emergent.mp3` y ejecute en Bash (en Windows, Git Bash):
+
+   ```
+   bash herramientas/leer_efectos.sh
+   python herramientas/mezclar_audio.py temporal .
+   ```
+
+8. **Revisión:** `bash herramientas/ver_fotogramas.sh revision 1 5 10 20` junta esos segundos en una imagen, `temporal/revision.png`.
+
+Los programas están hechos a la medida de este caso. `subtitulos.py` y `mezclar_audio.py` esperan 14 escenas y una canción que cambia en el segundo 193,5. `cortar_voz.py` y `limpiar_documentos.py` tienen escritos los nombres de los clips y las posiciones de los recortes. Con otra cantidad de escenas o con otra música hay que ajustarlos.
 
 ## Lo que conviene saber
 
