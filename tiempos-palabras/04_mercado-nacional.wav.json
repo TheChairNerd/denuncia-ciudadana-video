@@ -1,0 +1,660 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VNNI = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "ggml-turbo-q5.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:05,660"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 5660
+			},
+			"text": " El 6 de noviembre, el estudio de la propia alcaldía reconoció un mercado activo y competitivo,",
+			"tokens": [
+				{
+					"text": "[_BEG_]",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,000"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 0
+					},
+					"id": 50365,
+					"p": 0.979425,
+					"t_dtw": -1
+				},
+				{
+					"text": " El",
+					"timestamps": {
+						"from": "00:00:00,050",
+						"to": "00:00:00,130"
+					},
+					"offsets": {
+						"from": 50,
+						"to": 130
+					},
+					"id": 2699,
+					"p": 0.998064,
+					"t_dtw": 18
+				},
+				{
+					"text": " 6",
+					"timestamps": {
+						"from": "00:00:00,130",
+						"to": "00:00:00,320"
+					},
+					"offsets": {
+						"from": 130,
+						"to": 320
+					},
+					"id": 1386,
+					"p": 0.998917,
+					"t_dtw": 40
+				},
+				{
+					"text": " de",
+					"timestamps": {
+						"from": "00:00:00,320",
+						"to": "00:00:00,440"
+					},
+					"offsets": {
+						"from": 320,
+						"to": 440
+					},
+					"id": 368,
+					"p": 0.999983,
+					"t_dtw": 54
+				},
+				{
+					"text": " no",
+					"timestamps": {
+						"from": "00:00:00,480",
+						"to": "00:00:00,580"
+					},
+					"offsets": {
+						"from": 480,
+						"to": 580
+					},
+					"id": 572,
+					"p": 0.998163,
+					"t_dtw": 74
+				},
+				{
+					"text": "vie",
+					"timestamps": {
+						"from": "00:00:00,580",
+						"to": "00:00:00,770"
+					},
+					"offsets": {
+						"from": 580,
+						"to": 770
+					},
+					"id": 12702,
+					"p": 0.999952,
+					"t_dtw": 84
+				},
+				{
+					"text": "mbre",
+					"timestamps": {
+						"from": "00:00:00,770",
+						"to": "00:00:01,020"
+					},
+					"offsets": {
+						"from": 770,
+						"to": 1020
+					},
+					"id": 20014,
+					"p": 0.999929,
+					"t_dtw": 106
+				},
+				{
+					"text": ",",
+					"timestamps": {
+						"from": "00:00:01,020",
+						"to": "00:00:01,140"
+					},
+					"offsets": {
+						"from": 1020,
+						"to": 1140
+					},
+					"id": 11,
+					"p": 0.95737,
+					"t_dtw": 134
+				},
+				{
+					"text": " el",
+					"timestamps": {
+						"from": "00:00:01,140",
+						"to": "00:00:01,140"
+					},
+					"offsets": {
+						"from": 1140,
+						"to": 1140
+					},
+					"id": 806,
+					"p": 0.997687,
+					"t_dtw": 142
+				},
+				{
+					"text": " estudio",
+					"timestamps": {
+						"from": "00:00:01,300",
+						"to": "00:00:01,720"
+					},
+					"offsets": {
+						"from": 1300,
+						"to": 1720
+					},
+					"id": 44286,
+					"p": 0.990418,
+					"t_dtw": 176
+				},
+				{
+					"text": " de",
+					"timestamps": {
+						"from": "00:00:01,720",
+						"to": "00:00:01,850"
+					},
+					"offsets": {
+						"from": 1720,
+						"to": 1850
+					},
+					"id": 368,
+					"p": 0.999865,
+					"t_dtw": 192
+				},
+				{
+					"text": " la",
+					"timestamps": {
+						"from": "00:00:01,850",
+						"to": "00:00:01,980"
+					},
+					"offsets": {
+						"from": 1850,
+						"to": 1980
+					},
+					"id": 635,
+					"p": 0.999933,
+					"t_dtw": 204
+				},
+				{
+					"text": " propia",
+					"timestamps": {
+						"from": "00:00:01,980",
+						"to": "00:00:02,360"
+					},
+					"offsets": {
+						"from": 1980,
+						"to": 2360
+					},
+					"id": 40464,
+					"p": 0.999498,
+					"t_dtw": 238
+				},
+				{
+					"text": " alc",
+					"timestamps": {
+						"from": "00:00:02,360",
+						"to": "00:00:02,480"
+					},
+					"offsets": {
+						"from": 2360,
+						"to": 2480
+					},
+					"id": 20005,
+					"p": 0.665184,
+					"t_dtw": 254
+				},
+				{
+					"text": "ald",
+					"timestamps": {
+						"from": "00:00:02,550",
+						"to": "00:00:02,740"
+					},
+					"offsets": {
+						"from": 2550,
+						"to": 2740
+					},
+					"id": 3976,
+					"p": 0.999916,
+					"t_dtw": 272
+				},
+				{
+					"text": "ía",
+					"timestamps": {
+						"from": "00:00:02,740",
+						"to": "00:00:02,920"
+					},
+					"offsets": {
+						"from": 2740,
+						"to": 2920
+					},
+					"id": 2686,
+					"p": 0.999922,
+					"t_dtw": 292
+				},
+				{
+					"text": " rec",
+					"timestamps": {
+						"from": "00:00:02,920",
+						"to": "00:00:03,090"
+					},
+					"offsets": {
+						"from": 2920,
+						"to": 3090
+					},
+					"id": 850,
+					"p": 0.959451,
+					"t_dtw": 318
+				},
+				{
+					"text": "ono",
+					"timestamps": {
+						"from": "00:00:03,090",
+						"to": "00:00:03,260"
+					},
+					"offsets": {
+						"from": 3090,
+						"to": 3260
+					},
+					"id": 8957,
+					"p": 0.999868,
+					"t_dtw": 330
+				},
+				{
+					"text": "ció",
+					"timestamps": {
+						"from": "00:00:03,260",
+						"to": "00:00:03,410"
+					},
+					"offsets": {
+						"from": 3260,
+						"to": 3410
+					},
+					"id": 19609,
+					"p": 0.999897,
+					"t_dtw": 348
+				},
+				{
+					"text": " un",
+					"timestamps": {
+						"from": "00:00:03,440",
+						"to": "00:00:03,540"
+					},
+					"offsets": {
+						"from": 3440,
+						"to": 3540
+					},
+					"id": 517,
+					"p": 0.994152,
+					"t_dtw": 362
+				},
+				{
+					"text": " mercado",
+					"timestamps": {
+						"from": "00:00:03,540",
+						"to": "00:00:03,980"
+					},
+					"offsets": {
+						"from": 3540,
+						"to": 3980
+					},
+					"id": 24775,
+					"p": 0.999523,
+					"t_dtw": 398
+				},
+				{
+					"text": " activ",
+					"timestamps": {
+						"from": "00:00:03,980",
+						"to": "00:00:04,650"
+					},
+					"offsets": {
+						"from": 3980,
+						"to": 4650
+					},
+					"id": 2430,
+					"p": 0.971903,
+					"t_dtw": 450
+				},
+				{
+					"text": "o",
+					"timestamps": {
+						"from": "00:00:04,650",
+						"to": "00:00:04,740"
+					},
+					"offsets": {
+						"from": 4650,
+						"to": 4740
+					},
+					"id": 78,
+					"p": 0.999996,
+					"t_dtw": 472
+				},
+				{
+					"text": " y",
+					"timestamps": {
+						"from": "00:00:04,810",
+						"to": "00:00:04,870"
+					},
+					"offsets": {
+						"from": 4810,
+						"to": 4870
+					},
+					"id": 288,
+					"p": 0.992254,
+					"t_dtw": 488
+				},
+				{
+					"text": " competit",
+					"timestamps": {
+						"from": "00:00:04,940",
+						"to": "00:00:05,450"
+					},
+					"offsets": {
+						"from": 4940,
+						"to": 5450
+					},
+					"id": 41131,
+					"p": 0.980046,
+					"t_dtw": 528
+				},
+				{
+					"text": "ivo",
+					"timestamps": {
+						"from": "00:00:05,450",
+						"to": "00:00:05,660"
+					},
+					"offsets": {
+						"from": 5450,
+						"to": 5660
+					},
+					"id": 6340,
+					"p": 0.999983,
+					"t_dtw": 564
+				},
+				{
+					"text": ",",
+					"timestamps": {
+						"from": "00:00:05,660",
+						"to": "00:00:05,660"
+					},
+					"offsets": {
+						"from": 5660,
+						"to": 5660
+					},
+					"id": 11,
+					"p": 0.940944,
+					"t_dtw": 582
+				},
+				{
+					"text": "[_TT_283]",
+					"timestamps": {
+						"from": "00:00:05,660",
+						"to": "00:00:05,660"
+					},
+					"offsets": {
+						"from": 5660,
+						"to": 5660
+					},
+					"id": 50648,
+					"p": 0.493961,
+					"t_dtw": -1
+				}
+			]
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,980",
+				"to": "00:00:08,840"
+			},
+			"offsets": {
+				"from": 5980,
+				"to": 8840
+			},
+			"text": " con proveedores idóneos a nivel regional y nacional.",
+			"tokens": [
+				{
+					"text": " con",
+					"timestamps": {
+						"from": "00:00:05,980",
+						"to": "00:00:05,980"
+					},
+					"offsets": {
+						"from": 5980,
+						"to": 5980
+					},
+					"id": 416,
+					"p": 0.999908,
+					"t_dtw": 612
+				},
+				{
+					"text": " prove",
+					"timestamps": {
+						"from": "00:00:06,030",
+						"to": "00:00:06,160"
+					},
+					"offsets": {
+						"from": 6030,
+						"to": 6160
+					},
+					"id": 7081,
+					"p": 0.999901,
+					"t_dtw": 634
+				},
+				{
+					"text": "ed",
+					"timestamps": {
+						"from": "00:00:06,190",
+						"to": "00:00:06,320"
+					},
+					"offsets": {
+						"from": 6190,
+						"to": 6320
+					},
+					"id": 292,
+					"p": 0.999937,
+					"t_dtw": 650
+				},
+				{
+					"text": "ores",
+					"timestamps": {
+						"from": "00:00:06,320",
+						"to": "00:00:06,590"
+					},
+					"offsets": {
+						"from": 6320,
+						"to": 6590
+					},
+					"id": 2706,
+					"p": 0.999987,
+					"t_dtw": 670
+				},
+				{
+					"text": " id",
+					"timestamps": {
+						"from": "00:00:06,590",
+						"to": "00:00:06,720"
+					},
+					"offsets": {
+						"from": 6590,
+						"to": 6720
+					},
+					"id": 4496,
+					"p": 0.998687,
+					"t_dtw": 696
+				},
+				{
+					"text": "ó",
+					"timestamps": {
+						"from": "00:00:06,720",
+						"to": "00:00:06,780"
+					},
+					"offsets": {
+						"from": 6720,
+						"to": 6780
+					},
+					"id": 812,
+					"p": 0.999626,
+					"t_dtw": 704
+				},
+				{
+					"text": "ne",
+					"timestamps": {
+						"from": "00:00:06,780",
+						"to": "00:00:06,910"
+					},
+					"offsets": {
+						"from": 6780,
+						"to": 6910
+					},
+					"id": 716,
+					"p": 0.999811,
+					"t_dtw": 712
+				},
+				{
+					"text": "os",
+					"timestamps": {
+						"from": "00:00:06,910",
+						"to": "00:00:07,040"
+					},
+					"offsets": {
+						"from": 6910,
+						"to": 7040
+					},
+					"id": 329,
+					"p": 0.99996,
+					"t_dtw": 722
+				},
+				{
+					"text": " a",
+					"timestamps": {
+						"from": "00:00:07,040",
+						"to": "00:00:07,100"
+					},
+					"offsets": {
+						"from": 7040,
+						"to": 7100
+					},
+					"id": 257,
+					"p": 0.999996,
+					"t_dtw": 734
+				},
+				{
+					"text": " nivel",
+					"timestamps": {
+						"from": "00:00:07,100",
+						"to": "00:00:07,430"
+					},
+					"offsets": {
+						"from": 7100,
+						"to": 7430
+					},
+					"id": 24423,
+					"p": 0.999987,
+					"t_dtw": 758
+				},
+				{
+					"text": " regional",
+					"timestamps": {
+						"from": "00:00:07,430",
+						"to": "00:00:07,970"
+					},
+					"offsets": {
+						"from": 7430,
+						"to": 7970
+					},
+					"id": 10964,
+					"p": 0.999947,
+					"t_dtw": 804
+				},
+				{
+					"text": " y",
+					"timestamps": {
+						"from": "00:00:07,970",
+						"to": "00:00:08,010"
+					},
+					"offsets": {
+						"from": 7970,
+						"to": 8010
+					},
+					"id": 288,
+					"p": 0.999916,
+					"t_dtw": 840
+				},
+				{
+					"text": " nacional",
+					"timestamps": {
+						"from": "00:00:08,120",
+						"to": "00:00:08,570"
+					},
+					"offsets": {
+						"from": 8120,
+						"to": 8570
+					},
+					"id": 29836,
+					"p": 0.999737,
+					"t_dtw": 882
+				},
+				{
+					"text": ".",
+					"timestamps": {
+						"from": "00:00:08,570",
+						"to": "00:00:08,840"
+					},
+					"offsets": {
+						"from": 8570,
+						"to": 8840
+					},
+					"id": 13,
+					"p": 0.999617,
+					"t_dtw": 882
+				},
+				{
+					"text": "[_TT_442]",
+					"timestamps": {
+						"from": "00:00:08,840",
+						"to": "00:00:08,840"
+					},
+					"offsets": {
+						"from": 8840,
+						"to": 8840
+					},
+					"id": 50807,
+					"p": 0.452595,
+					"t_dtw": -1
+				}
+			]
+		}
+	]
+}

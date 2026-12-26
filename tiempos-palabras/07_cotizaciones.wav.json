@@ -1,0 +1,506 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VNNI = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "ggml-turbo-q5.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,640"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3640
+			},
+			"text": " El estudio del sector registra tres cotizaciones de referencia.",
+			"tokens": [
+				{
+					"text": "[_BEG_]",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,000"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 0
+					},
+					"id": 50365,
+					"p": 0.978772,
+					"t_dtw": -1
+				},
+				{
+					"text": " El",
+					"timestamps": {
+						"from": "00:00:00,030",
+						"to": "00:00:00,120"
+					},
+					"offsets": {
+						"from": 30,
+						"to": 120
+					},
+					"id": 2699,
+					"p": 0.988891,
+					"t_dtw": 16
+				},
+				{
+					"text": " estudio",
+					"timestamps": {
+						"from": "00:00:00,120",
+						"to": "00:00:00,560"
+					},
+					"offsets": {
+						"from": 120,
+						"to": 560
+					},
+					"id": 44286,
+					"p": 0.997189,
+					"t_dtw": 52
+				},
+				{
+					"text": " del",
+					"timestamps": {
+						"from": "00:00:00,560",
+						"to": "00:00:00,710"
+					},
+					"offsets": {
+						"from": 560,
+						"to": 710
+					},
+					"id": 1103,
+					"p": 0.999394,
+					"t_dtw": 72
+				},
+				{
+					"text": " sector",
+					"timestamps": {
+						"from": "00:00:00,760",
+						"to": "00:00:01,130"
+					},
+					"offsets": {
+						"from": 760,
+						"to": 1130
+					},
+					"id": 6977,
+					"p": 0.997765,
+					"t_dtw": 108
+				},
+				{
+					"text": " regist",
+					"timestamps": {
+						"from": "00:00:01,130",
+						"to": "00:00:01,510"
+					},
+					"offsets": {
+						"from": 1130,
+						"to": 1510
+					},
+					"id": 11376,
+					"p": 0.995517,
+					"t_dtw": 154
+				},
+				{
+					"text": "ra",
+					"timestamps": {
+						"from": "00:00:01,510",
+						"to": "00:00:01,590"
+					},
+					"offsets": {
+						"from": 1510,
+						"to": 1590
+					},
+					"id": 424,
+					"p": 0.999924,
+					"t_dtw": 180
+				},
+				{
+					"text": " tres",
+					"timestamps": {
+						"from": "00:00:01,680",
+						"to": "00:00:01,810"
+					},
+					"offsets": {
+						"from": 1680,
+						"to": 1810
+					},
+					"id": 15890,
+					"p": 0.949229,
+					"t_dtw": 214
+				},
+				{
+					"text": " cot",
+					"timestamps": {
+						"from": "00:00:01,970",
+						"to": "00:00:02,070"
+					},
+					"offsets": {
+						"from": 1970,
+						"to": 2070
+					},
+					"id": 26529,
+					"p": 0.996415,
+					"t_dtw": 238
+				},
+				{
+					"text": "iz",
+					"timestamps": {
+						"from": "00:00:02,070",
+						"to": "00:00:02,180"
+					},
+					"offsets": {
+						"from": 2070,
+						"to": 2180
+					},
+					"id": 590,
+					"p": 0.999735,
+					"t_dtw": 254
+				},
+				{
+					"text": "aciones",
+					"timestamps": {
+						"from": "00:00:02,250",
+						"to": "00:00:02,580"
+					},
+					"offsets": {
+						"from": 2250,
+						"to": 2580
+					},
+					"id": 9188,
+					"p": 0.999979,
+					"t_dtw": 282
+				},
+				{
+					"text": " de",
+					"timestamps": {
+						"from": "00:00:02,670",
+						"to": "00:00:02,750"
+					},
+					"offsets": {
+						"from": 2670,
+						"to": 2750
+					},
+					"id": 368,
+					"p": 0.997982,
+					"t_dtw": 300
+				},
+				{
+					"text": " refer",
+					"timestamps": {
+						"from": "00:00:02,750",
+						"to": "00:00:03,050"
+					},
+					"offsets": {
+						"from": 2750,
+						"to": 3050
+					},
+					"id": 2864,
+					"p": 0.998294,
+					"t_dtw": 326
+				},
+				{
+					"text": "encia",
+					"timestamps": {
+						"from": "00:00:03,050",
+						"to": "00:00:03,360"
+					},
+					"offsets": {
+						"from": 3050,
+						"to": 3360
+					},
+					"id": 10974,
+					"p": 0.99992,
+					"t_dtw": 360
+				},
+				{
+					"text": ".",
+					"timestamps": {
+						"from": "00:00:03,360",
+						"to": "00:00:03,640"
+					},
+					"offsets": {
+						"from": 3360,
+						"to": 3640
+					},
+					"id": 13,
+					"p": 0.986154,
+					"t_dtw": 384
+				},
+				{
+					"text": "[_TT_182]",
+					"timestamps": {
+						"from": "00:00:03,640",
+						"to": "00:00:03,640"
+					},
+					"offsets": {
+						"from": 3640,
+						"to": 3640
+					},
+					"id": 50547,
+					"p": 0.63201,
+					"t_dtw": -1
+				}
+			]
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,040",
+				"to": "00:00:08,920"
+			},
+			"offsets": {
+				"from": 4040,
+				"to": 8920
+			},
+			"text": " La diferencia entre la mayor y la menor, apenas 38,500 pesos.",
+			"tokens": [
+				{
+					"text": " La",
+					"timestamps": {
+						"from": "00:00:04,040",
+						"to": "00:00:04,040"
+					},
+					"offsets": {
+						"from": 4040,
+						"to": 4040
+					},
+					"id": 2369,
+					"p": 0.695371,
+					"t_dtw": 412
+				},
+				{
+					"text": " diferencia",
+					"timestamps": {
+						"from": "00:00:04,070",
+						"to": "00:00:04,490"
+					},
+					"offsets": {
+						"from": 4070,
+						"to": 4490
+					},
+					"id": 38844,
+					"p": 0.999889,
+					"t_dtw": 460
+				},
+				{
+					"text": " entre",
+					"timestamps": {
+						"from": "00:00:04,490",
+						"to": "00:00:04,840"
+					},
+					"offsets": {
+						"from": 4490,
+						"to": 4840
+					},
+					"id": 3962,
+					"p": 0.999952,
+					"t_dtw": 488
+				},
+				{
+					"text": " la",
+					"timestamps": {
+						"from": "00:00:04,840",
+						"to": "00:00:04,900"
+					},
+					"offsets": {
+						"from": 4840,
+						"to": 4900
+					},
+					"id": 635,
+					"p": 0.999968,
+					"t_dtw": 504
+				},
+				{
+					"text": " mayor",
+					"timestamps": {
+						"from": "00:00:05,030",
+						"to": "00:00:05,330"
+					},
+					"offsets": {
+						"from": 5030,
+						"to": 5330
+					},
+					"id": 10120,
+					"p": 0.999762,
+					"t_dtw": 540
+				},
+				{
+					"text": " y",
+					"timestamps": {
+						"from": "00:00:05,330",
+						"to": "00:00:05,400"
+					},
+					"offsets": {
+						"from": 5330,
+						"to": 5400
+					},
+					"id": 288,
+					"p": 0.999973,
+					"t_dtw": 564
+				},
+				{
+					"text": " la",
+					"timestamps": {
+						"from": "00:00:05,400",
+						"to": "00:00:05,540"
+					},
+					"offsets": {
+						"from": 5400,
+						"to": 5540
+					},
+					"id": 635,
+					"p": 0.999985,
+					"t_dtw": 574
+				},
+				{
+					"text": " menor",
+					"timestamps": {
+						"from": "00:00:05,540",
+						"to": "00:00:05,850"
+					},
+					"offsets": {
+						"from": 5540,
+						"to": 5850
+					},
+					"id": 26343,
+					"p": 0.999836,
+					"t_dtw": 608
+				},
+				{
+					"text": ",",
+					"timestamps": {
+						"from": "00:00:06,010",
+						"to": "00:00:06,060"
+					},
+					"offsets": {
+						"from": 6010,
+						"to": 6060
+					},
+					"id": 11,
+					"p": 0.908812,
+					"t_dtw": 628
+				},
+				{
+					"text": " apenas",
+					"timestamps": {
+						"from": "00:00:06,060",
+						"to": "00:00:06,610"
+					},
+					"offsets": {
+						"from": 6060,
+						"to": 6610
+					},
+					"id": 18561,
+					"p": 0.98497,
+					"t_dtw": 684
+				},
+				{
+					"text": " 38",
+					"timestamps": {
+						"from": "00:00:06,610",
+						"to": "00:00:07,160"
+					},
+					"offsets": {
+						"from": 6610,
+						"to": 7160
+					},
+					"id": 12843,
+					"p": 0.587179,
+					"t_dtw": 732
+				},
+				{
+					"text": ",",
+					"timestamps": {
+						"from": "00:00:07,160",
+						"to": "00:00:07,340"
+					},
+					"offsets": {
+						"from": 7160,
+						"to": 7340
+					},
+					"id": 11,
+					"p": 0.529843,
+					"t_dtw": 790
+				},
+				{
+					"text": "500",
+					"timestamps": {
+						"from": "00:00:07,340",
+						"to": "00:00:08,160"
+					},
+					"offsets": {
+						"from": 7340,
+						"to": 8160
+					},
+					"id": 7526,
+					"p": 0.996959,
+					"t_dtw": 844
+				},
+				{
+					"text": " pesos",
+					"timestamps": {
+						"from": "00:00:08,160",
+						"to": "00:00:08,610"
+					},
+					"offsets": {
+						"from": 8160,
+						"to": 8610
+					},
+					"id": 33204,
+					"p": 0.99942,
+					"t_dtw": 890
+				},
+				{
+					"text": ".",
+					"timestamps": {
+						"from": "00:00:08,670",
+						"to": "00:00:08,920"
+					},
+					"offsets": {
+						"from": 8670,
+						"to": 8920
+					},
+					"id": 13,
+					"p": 0.999567,
+					"t_dtw": 890
+				},
+				{
+					"text": "[_TT_446]",
+					"timestamps": {
+						"from": "00:00:08,920",
+						"to": "00:00:08,920"
+					},
+					"offsets": {
+						"from": 8920,
+						"to": 8920
+					},
+					"id": 50811,
+					"p": 0.350224,
+					"t_dtw": -1
+				}
+			]
+		}
+	]
+}

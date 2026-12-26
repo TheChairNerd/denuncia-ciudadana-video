@@ -1,0 +1,14 @@
+{
+  "name": "denuncia-ciudadana-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Video vertical de denuncia ciudadana: documentos, voz, subtítulos y gráficos animados",
+  "scripts": {
+    "ver": "hyperframes preview video",
+    "prueba": "hyperframes render video -o temporal/prueba.mp4 --start 0 --end 6 -q draft",
+    "exportar": "hyperframes render video -o temporal/video.mp4 -q high --max-bitrate 14M"
+  },
+  "dependencies": {
+    "hyperframes": "0.10.75"
+  }
+}

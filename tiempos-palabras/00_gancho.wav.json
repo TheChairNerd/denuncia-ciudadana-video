@@ -1,0 +1,339 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VNNI = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "ggml-turbo-q5.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:05,440"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 5440
+			},
+			"text": " Esta oferta era 15 millones de pesos más barata y ni siquiera la evaluaron.",
+			"tokens": [
+				{
+					"text": "[_BEG_]",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,000"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 0
+					},
+					"id": 50365,
+					"p": 0.92078,
+					"t_dtw": -1
+				},
+				{
+					"text": " Esta",
+					"timestamps": {
+						"from": "00:00:00,060",
+						"to": "00:00:00,320"
+					},
+					"offsets": {
+						"from": 60,
+						"to": 320
+					},
+					"id": 20547,
+					"p": 0.971306,
+					"t_dtw": 28
+				},
+				{
+					"text": " of",
+					"timestamps": {
+						"from": "00:00:00,320",
+						"to": "00:00:00,480"
+					},
+					"offsets": {
+						"from": 320,
+						"to": 480
+					},
+					"id": 295,
+					"p": 0.999775,
+					"t_dtw": 48
+				},
+				{
+					"text": "erta",
+					"timestamps": {
+						"from": "00:00:00,480",
+						"to": "00:00:00,790"
+					},
+					"offsets": {
+						"from": 480,
+						"to": 790
+					},
+					"id": 22765,
+					"p": 0.999964,
+					"t_dtw": 74
+				},
+				{
+					"text": " era",
+					"timestamps": {
+						"from": "00:00:00,790",
+						"to": "00:00:01,030"
+					},
+					"offsets": {
+						"from": 790,
+						"to": 1030
+					},
+					"id": 4249,
+					"p": 0.998974,
+					"t_dtw": 104
+				},
+				{
+					"text": " 15",
+					"timestamps": {
+						"from": "00:00:01,030",
+						"to": "00:00:01,480"
+					},
+					"offsets": {
+						"from": 1030,
+						"to": 1480
+					},
+					"id": 2119,
+					"p": 0.798285,
+					"t_dtw": 154
+				},
+				{
+					"text": " millones",
+					"timestamps": {
+						"from": "00:00:01,550",
+						"to": "00:00:02,130"
+					},
+					"offsets": {
+						"from": 1550,
+						"to": 2130
+					},
+					"id": 22416,
+					"p": 0.9987,
+					"t_dtw": 196
+				},
+				{
+					"text": " de",
+					"timestamps": {
+						"from": "00:00:02,130",
+						"to": "00:00:02,290"
+					},
+					"offsets": {
+						"from": 2130,
+						"to": 2290
+					},
+					"id": 368,
+					"p": 0.999205,
+					"t_dtw": 214
+				},
+				{
+					"text": " pesos",
+					"timestamps": {
+						"from": "00:00:02,290",
+						"to": "00:00:02,680"
+					},
+					"offsets": {
+						"from": 2290,
+						"to": 2680
+					},
+					"id": 33204,
+					"p": 0.999628,
+					"t_dtw": 246
+				},
+				{
+					"text": " más",
+					"timestamps": {
+						"from": "00:00:02,680",
+						"to": "00:00:02,910"
+					},
+					"offsets": {
+						"from": 2680,
+						"to": 2910
+					},
+					"id": 3573,
+					"p": 0.998456,
+					"t_dtw": 292
+				},
+				{
+					"text": " bar",
+					"timestamps": {
+						"from": "00:00:02,940",
+						"to": "00:00:03,160"
+					},
+					"offsets": {
+						"from": 2940,
+						"to": 3160
+					},
+					"id": 2159,
+					"p": 0.999281,
+					"t_dtw": 318
+				},
+				{
+					"text": "ata",
+					"timestamps": {
+						"from": "00:00:03,160",
+						"to": "00:00:03,440"
+					},
+					"offsets": {
+						"from": 3160,
+						"to": 3440
+					},
+					"id": 3274,
+					"p": 0.999903,
+					"t_dtw": 342
+				},
+				{
+					"text": " y",
+					"timestamps": {
+						"from": "00:00:03,440",
+						"to": "00:00:03,480"
+					},
+					"offsets": {
+						"from": 3440,
+						"to": 3480
+					},
+					"id": 288,
+					"p": 0.386665,
+					"t_dtw": 398
+				},
+				{
+					"text": " ni",
+					"timestamps": {
+						"from": "00:00:03,680",
+						"to": "00:00:03,680"
+					},
+					"offsets": {
+						"from": 3680,
+						"to": 3680
+					},
+					"id": 3867,
+					"p": 0.997215,
+					"t_dtw": 416
+				},
+				{
+					"text": " si",
+					"timestamps": {
+						"from": "00:00:03,840",
+						"to": "00:00:03,840"
+					},
+					"offsets": {
+						"from": 3840,
+						"to": 3840
+					},
+					"id": 1511,
+					"p": 0.998104,
+					"t_dtw": 442
+				},
+				{
+					"text": "quiera",
+					"timestamps": {
+						"from": "00:00:03,890",
+						"to": "00:00:04,310"
+					},
+					"offsets": {
+						"from": 3890,
+						"to": 4310
+					},
+					"id": 35134,
+					"p": 0.999844,
+					"t_dtw": 466
+				},
+				{
+					"text": " la",
+					"timestamps": {
+						"from": "00:00:04,310",
+						"to": "00:00:04,470"
+					},
+					"offsets": {
+						"from": 4310,
+						"to": 4470
+					},
+					"id": 635,
+					"p": 0.999112,
+					"t_dtw": 484
+				},
+				{
+					"text": " evalu",
+					"timestamps": {
+						"from": "00:00:04,480",
+						"to": "00:00:04,870"
+					},
+					"offsets": {
+						"from": 4480,
+						"to": 4870
+					},
+					"id": 6133,
+					"p": 0.997862,
+					"t_dtw": 514
+				},
+				{
+					"text": "aron",
+					"timestamps": {
+						"from": "00:00:04,870",
+						"to": "00:00:05,170"
+					},
+					"offsets": {
+						"from": 4870,
+						"to": 5170
+					},
+					"id": 6372,
+					"p": 0.999968,
+					"t_dtw": 542
+				},
+				{
+					"text": ".",
+					"timestamps": {
+						"from": "00:00:05,170",
+						"to": "00:00:05,420"
+					},
+					"offsets": {
+						"from": 5170,
+						"to": 5420
+					},
+					"id": 13,
+					"p": 0.996656,
+					"t_dtw": 542
+				},
+				{
+					"text": "[_TT_272]",
+					"timestamps": {
+						"from": "00:00:05,440",
+						"to": "00:00:05,440"
+					},
+					"offsets": {
+						"from": 5440,
+						"to": 5440
+					},
+					"id": 50637,
+					"p": 0.46192,
+					"t_dtw": -1
+				}
+			]
+		}
+	]
+}

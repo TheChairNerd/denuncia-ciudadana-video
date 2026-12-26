@@ -1,0 +1,562 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VNNI = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "ggml-turbo-q5.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:06,820"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 6820
+			},
+			"text": " Las personas con discapacidad de Segovia merecen ayudas adecuadas, entregas verificables y cuentas claras.",
+			"tokens": [
+				{
+					"text": "[_BEG_]",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,000"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 0
+					},
+					"id": 50365,
+					"p": 0.902932,
+					"t_dtw": -1
+				},
+				{
+					"text": " Las",
+					"timestamps": {
+						"from": "00:00:00,060",
+						"to": "00:00:00,180"
+					},
+					"offsets": {
+						"from": 60,
+						"to": 180
+					},
+					"id": 10663,
+					"p": 0.979759,
+					"t_dtw": 22
+				},
+				{
+					"text": " personas",
+					"timestamps": {
+						"from": "00:00:00,180",
+						"to": "00:00:00,640"
+					},
+					"offsets": {
+						"from": 180,
+						"to": 640
+					},
+					"id": 12019,
+					"p": 0.999617,
+					"t_dtw": 60
+				},
+				{
+					"text": " con",
+					"timestamps": {
+						"from": "00:00:00,670",
+						"to": "00:00:00,850"
+					},
+					"offsets": {
+						"from": 670,
+						"to": 850
+					},
+					"id": 416,
+					"p": 0.999949,
+					"t_dtw": 86
+				},
+				{
+					"text": " dis",
+					"timestamps": {
+						"from": "00:00:00,850",
+						"to": "00:00:00,960"
+					},
+					"offsets": {
+						"from": 850,
+						"to": 960
+					},
+					"id": 717,
+					"p": 0.995294,
+					"t_dtw": 102
+				},
+				{
+					"text": "cap",
+					"timestamps": {
+						"from": "00:00:01,040",
+						"to": "00:00:01,210"
+					},
+					"offsets": {
+						"from": 1040,
+						"to": 1210
+					},
+					"id": 9485,
+					"p": 0.999947,
+					"t_dtw": 118
+				},
+				{
+					"text": "ac",
+					"timestamps": {
+						"from": "00:00:01,210",
+						"to": "00:00:01,250"
+					},
+					"offsets": {
+						"from": 1210,
+						"to": 1250
+					},
+					"id": 326,
+					"p": 0.999992,
+					"t_dtw": 134
+				},
+				{
+					"text": "idad",
+					"timestamps": {
+						"from": "00:00:01,330",
+						"to": "00:00:01,530"
+					},
+					"offsets": {
+						"from": 1330,
+						"to": 1530
+					},
+					"id": 4580,
+					"p": 0.999912,
+					"t_dtw": 154
+				},
+				{
+					"text": " de",
+					"timestamps": {
+						"from": "00:00:01,610",
+						"to": "00:00:01,680"
+					},
+					"offsets": {
+						"from": 1610,
+						"to": 1680
+					},
+					"id": 368,
+					"p": 0.998637,
+					"t_dtw": 166
+				},
+				{
+					"text": " Se",
+					"timestamps": {
+						"from": "00:00:01,680",
+						"to": "00:00:01,810"
+					},
+					"offsets": {
+						"from": 1680,
+						"to": 1810
+					},
+					"id": 1100,
+					"p": 0.995788,
+					"t_dtw": 184
+				},
+				{
+					"text": "go",
+					"timestamps": {
+						"from": "00:00:01,810",
+						"to": "00:00:01,930"
+					},
+					"offsets": {
+						"from": 1810,
+						"to": 1930
+					},
+					"id": 1571,
+					"p": 0.998449,
+					"t_dtw": 196
+				},
+				{
+					"text": "via",
+					"timestamps": {
+						"from": "00:00:01,930",
+						"to": "00:00:02,160"
+					},
+					"offsets": {
+						"from": 1930,
+						"to": 2160
+					},
+					"id": 11617,
+					"p": 0.99964,
+					"t_dtw": 214
+				},
+				{
+					"text": " mere",
+					"timestamps": {
+						"from": "00:00:02,160",
+						"to": "00:00:02,430"
+					},
+					"offsets": {
+						"from": 2160,
+						"to": 2430
+					},
+					"id": 8401,
+					"p": 0.974695,
+					"t_dtw": 250
+				},
+				{
+					"text": "cen",
+					"timestamps": {
+						"from": "00:00:02,450",
+						"to": "00:00:02,660"
+					},
+					"offsets": {
+						"from": 2450,
+						"to": 2660
+					},
+					"id": 13037,
+					"p": 0.99995,
+					"t_dtw": 270
+				},
+				{
+					"text": " ayud",
+					"timestamps": {
+						"from": "00:00:02,660",
+						"to": "00:00:02,950"
+					},
+					"offsets": {
+						"from": 2660,
+						"to": 2950
+					},
+					"id": 20333,
+					"p": 0.995248,
+					"t_dtw": 302
+				},
+				{
+					"text": "as",
+					"timestamps": {
+						"from": "00:00:02,950",
+						"to": "00:00:03,090"
+					},
+					"offsets": {
+						"from": 2950,
+						"to": 3090
+					},
+					"id": 296,
+					"p": 0.999994,
+					"t_dtw": 318
+				},
+				{
+					"text": " ad",
+					"timestamps": {
+						"from": "00:00:03,090",
+						"to": "00:00:03,230"
+					},
+					"offsets": {
+						"from": 3090,
+						"to": 3230
+					},
+					"id": 614,
+					"p": 0.996864,
+					"t_dtw": 334
+				},
+				{
+					"text": "ec",
+					"timestamps": {
+						"from": "00:00:03,230",
+						"to": "00:00:03,370"
+					},
+					"offsets": {
+						"from": 3230,
+						"to": 3370
+					},
+					"id": 3045,
+					"p": 0.999914,
+					"t_dtw": 352
+				},
+				{
+					"text": "u",
+					"timestamps": {
+						"from": "00:00:03,370",
+						"to": "00:00:03,380"
+					},
+					"offsets": {
+						"from": 3370,
+						"to": 3380
+					},
+					"id": 84,
+					"p": 0.999998,
+					"t_dtw": 362
+				},
+				{
+					"text": "adas",
+					"timestamps": {
+						"from": "00:00:03,500",
+						"to": "00:00:03,720"
+					},
+					"offsets": {
+						"from": 3500,
+						"to": 3720
+					},
+					"id": 6872,
+					"p": 0.999924,
+					"t_dtw": 386
+				},
+				{
+					"text": ",",
+					"timestamps": {
+						"from": "00:00:03,720",
+						"to": "00:00:03,890"
+					},
+					"offsets": {
+						"from": 3720,
+						"to": 3890
+					},
+					"id": 11,
+					"p": 0.972159,
+					"t_dtw": 428
+				},
+				{
+					"text": " entreg",
+					"timestamps": {
+						"from": "00:00:04,240",
+						"to": "00:00:04,380"
+					},
+					"offsets": {
+						"from": 4240,
+						"to": 4380
+					},
+					"id": 32843,
+					"p": 0.640787,
+					"t_dtw": 454
+				},
+				{
+					"text": "as",
+					"timestamps": {
+						"from": "00:00:04,440",
+						"to": "00:00:04,540"
+					},
+					"offsets": {
+						"from": 4440,
+						"to": 4540
+					},
+					"id": 296,
+					"p": 0.999987,
+					"t_dtw": 474
+				},
+				{
+					"text": " ver",
+					"timestamps": {
+						"from": "00:00:04,540",
+						"to": "00:00:04,690"
+					},
+					"offsets": {
+						"from": 4540,
+						"to": 4690
+					},
+					"id": 1306,
+					"p": 0.99613,
+					"t_dtw": 494
+				},
+				{
+					"text": "ific",
+					"timestamps": {
+						"from": "00:00:04,770",
+						"to": "00:00:05,090"
+					},
+					"offsets": {
+						"from": 4770,
+						"to": 5090
+					},
+					"id": 1089,
+					"p": 0.999878,
+					"t_dtw": 518
+				},
+				{
+					"text": "ables",
+					"timestamps": {
+						"from": "00:00:05,180",
+						"to": "00:00:05,510"
+					},
+					"offsets": {
+						"from": 5180,
+						"to": 5510
+					},
+					"id": 2965,
+					"p": 0.999956,
+					"t_dtw": 548
+				},
+				{
+					"text": " y",
+					"timestamps": {
+						"from": "00:00:05,520",
+						"to": "00:00:05,790"
+					},
+					"offsets": {
+						"from": 5520,
+						"to": 5790
+					},
+					"id": 288,
+					"p": 0.97532,
+					"t_dtw": 580
+				},
+				{
+					"text": " cuent",
+					"timestamps": {
+						"from": "00:00:05,910",
+						"to": "00:00:06,170"
+					},
+					"offsets": {
+						"from": 5910,
+						"to": 6170
+					},
+					"id": 46414,
+					"p": 0.977,
+					"t_dtw": 614
+				},
+				{
+					"text": "as",
+					"timestamps": {
+						"from": "00:00:06,170",
+						"to": "00:00:06,280"
+					},
+					"offsets": {
+						"from": 6170,
+						"to": 6280
+					},
+					"id": 296,
+					"p": 0.999989,
+					"t_dtw": 628
+				},
+				{
+					"text": " clar",
+					"timestamps": {
+						"from": "00:00:06,280",
+						"to": "00:00:06,510"
+					},
+					"offsets": {
+						"from": 6280,
+						"to": 6510
+					},
+					"id": 6093,
+					"p": 0.988876,
+					"t_dtw": 648
+				},
+				{
+					"text": "as",
+					"timestamps": {
+						"from": "00:00:06,510",
+						"to": "00:00:06,620"
+					},
+					"offsets": {
+						"from": 6510,
+						"to": 6620
+					},
+					"id": 296,
+					"p": 0.999992,
+					"t_dtw": 680
+				},
+				{
+					"text": ".",
+					"timestamps": {
+						"from": "00:00:06,620",
+						"to": "00:00:06,790"
+					},
+					"offsets": {
+						"from": 6620,
+						"to": 6790
+					},
+					"id": 13,
+					"p": 0.997674,
+					"t_dtw": 702
+				},
+				{
+					"text": "[_TT_341]",
+					"timestamps": {
+						"from": "00:00:06,820",
+						"to": "00:00:06,820"
+					},
+					"offsets": {
+						"from": 6820,
+						"to": 6820
+					},
+					"id": 50706,
+					"p": 0.419651,
+					"t_dtw": -1
+				}
+			]
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,300",
+				"to": "00:00:07,840"
+			},
+			"offsets": {
+				"from": 7300,
+				"to": 7840
+			},
+			"text": " Juan Mira",
+			"tokens": [
+				{
+					"text": " Juan",
+					"timestamps": {
+						"from": "00:00:07,330",
+						"to": "00:00:07,330"
+					},
+					"offsets": {
+						"from": 7330,
+						"to": 7330
+					},
+					"id": 17064,
+					"p": 0.997582,
+					"t_dtw": 752
+				},
+				{
+					"text": " Mira",
+					"timestamps": {
+						"from": "00:00:07,370",
+						"to": "00:00:07,840"
+					},
+					"offsets": {
+						"from": 7370,
+						"to": 7840
+					},
+					"id": 28394,
+					"p": 0.966542,
+					"t_dtw": 782
+				},
+				{
+					"text": "[_TT_392]",
+					"timestamps": {
+						"from": "00:00:07,840",
+						"to": "00:00:07,840"
+					},
+					"offsets": {
+						"from": 7840,
+						"to": 7840
+					},
+					"id": 50757,
+					"p": 0.328129,
+					"t_dtw": -1
+				}
+			]
+		}
+	]
+}

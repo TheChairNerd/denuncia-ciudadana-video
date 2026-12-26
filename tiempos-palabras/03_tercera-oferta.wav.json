@@ -1,0 +1,437 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VNNI = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "ggml-turbo-q5.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:06,840"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 6840
+			},
+			"text": " Hubo una tercera oferta. La Fundación Ángeles Inquietos declaró 43 millones 900 mil pesos.",
+			"tokens": [
+				{
+					"text": "[_BEG_]",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,000"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 0
+					},
+					"id": 50365,
+					"p": 0.972313,
+					"t_dtw": -1
+				},
+				{
+					"text": " Hub",
+					"timestamps": {
+						"from": "00:00:00,020",
+						"to": "00:00:00,180"
+					},
+					"offsets": {
+						"from": 20,
+						"to": 180
+					},
+					"id": 18986,
+					"p": 0.834001,
+					"t_dtw": 18
+				},
+				{
+					"text": "o",
+					"timestamps": {
+						"from": "00:00:00,180",
+						"to": "00:00:00,240"
+					},
+					"offsets": {
+						"from": 180,
+						"to": 240
+					},
+					"id": 78,
+					"p": 0.999908,
+					"t_dtw": 26
+				},
+				{
+					"text": " una",
+					"timestamps": {
+						"from": "00:00:00,240",
+						"to": "00:00:00,420"
+					},
+					"offsets": {
+						"from": 240,
+						"to": 420
+					},
+					"id": 2002,
+					"p": 0.998767,
+					"t_dtw": 48
+				},
+				{
+					"text": " ter",
+					"timestamps": {
+						"from": "00:00:00,420",
+						"to": "00:00:00,600"
+					},
+					"offsets": {
+						"from": 420,
+						"to": 600
+					},
+					"id": 1796,
+					"p": 0.99674,
+					"t_dtw": 74
+				},
+				{
+					"text": "cera",
+					"timestamps": {
+						"from": "00:00:00,600",
+						"to": "00:00:00,840"
+					},
+					"offsets": {
+						"from": 600,
+						"to": 840
+					},
+					"id": 41034,
+					"p": 0.999584,
+					"t_dtw": 94
+				},
+				{
+					"text": " of",
+					"timestamps": {
+						"from": "00:00:00,840",
+						"to": "00:00:00,960"
+					},
+					"offsets": {
+						"from": 840,
+						"to": 960
+					},
+					"id": 295,
+					"p": 0.99859,
+					"t_dtw": 114
+				},
+				{
+					"text": "erta",
+					"timestamps": {
+						"from": "00:00:00,960",
+						"to": "00:00:01,200"
+					},
+					"offsets": {
+						"from": 960,
+						"to": 1200
+					},
+					"id": 22765,
+					"p": 0.999929,
+					"t_dtw": 140
+				},
+				{
+					"text": ".",
+					"timestamps": {
+						"from": "00:00:01,200",
+						"to": "00:00:01,390"
+					},
+					"offsets": {
+						"from": 1200,
+						"to": 1390
+					},
+					"id": 13,
+					"p": 0.776071,
+					"t_dtw": 160
+				},
+				{
+					"text": " La",
+					"timestamps": {
+						"from": "00:00:01,390",
+						"to": "00:00:01,470"
+					},
+					"offsets": {
+						"from": 1390,
+						"to": 1470
+					},
+					"id": 2369,
+					"p": 0.684131,
+					"t_dtw": 186
+				},
+				{
+					"text": " Fund",
+					"timestamps": {
+						"from": "00:00:01,750",
+						"to": "00:00:01,880"
+					},
+					"offsets": {
+						"from": 1750,
+						"to": 1880
+					},
+					"id": 13493,
+					"p": 0.63312,
+					"t_dtw": 206
+				},
+				{
+					"text": "ación",
+					"timestamps": {
+						"from": "00:00:01,950",
+						"to": "00:00:02,290"
+					},
+					"offsets": {
+						"from": 1950,
+						"to": 2290
+					},
+					"id": 3482,
+					"p": 0.999855,
+					"t_dtw": 242
+				},
+				{
+					"text": " Á",
+					"timestamps": {
+						"from": "00:00:02,290",
+						"to": "00:00:02,370"
+					},
+					"offsets": {
+						"from": 2290,
+						"to": 2370
+					},
+					"id": 24205,
+					"p": 0.996725,
+					"t_dtw": 272
+				},
+				{
+					"text": "ng",
+					"timestamps": {
+						"from": "00:00:02,370",
+						"to": "00:00:02,450"
+					},
+					"offsets": {
+						"from": 2370,
+						"to": 2450
+					},
+					"id": 872,
+					"p": 0.99955,
+					"t_dtw": 280
+				},
+				{
+					"text": "eles",
+					"timestamps": {
+						"from": "00:00:02,580",
+						"to": "00:00:02,850"
+					},
+					"offsets": {
+						"from": 2580,
+						"to": 2850
+					},
+					"id": 6972,
+					"p": 0.999773,
+					"t_dtw": 300
+				},
+				{
+					"text": " In",
+					"timestamps": {
+						"from": "00:00:02,850",
+						"to": "00:00:02,970"
+					},
+					"offsets": {
+						"from": 2850,
+						"to": 2970
+					},
+					"id": 682,
+					"p": 0.931562,
+					"t_dtw": 318
+				},
+				{
+					"text": "qu",
+					"timestamps": {
+						"from": "00:00:03,020",
+						"to": "00:00:03,170"
+					},
+					"offsets": {
+						"from": 3020,
+						"to": 3170
+					},
+					"id": 358,
+					"p": 0.996208,
+					"t_dtw": 328
+				},
+				{
+					"text": "iet",
+					"timestamps": {
+						"from": "00:00:03,170",
+						"to": "00:00:03,380"
+					},
+					"offsets": {
+						"from": 3170,
+						"to": 3380
+					},
+					"id": 1684,
+					"p": 0.998664,
+					"t_dtw": 346
+				},
+				{
+					"text": "os",
+					"timestamps": {
+						"from": "00:00:03,460",
+						"to": "00:00:03,570"
+					},
+					"offsets": {
+						"from": 3460,
+						"to": 3570
+					},
+					"id": 329,
+					"p": 0.999743,
+					"t_dtw": 360
+				},
+				{
+					"text": " declar",
+					"timestamps": {
+						"from": "00:00:03,620",
+						"to": "00:00:04,050"
+					},
+					"offsets": {
+						"from": 3620,
+						"to": 4050
+					},
+					"id": 16694,
+					"p": 0.986594,
+					"t_dtw": 400
+				},
+				{
+					"text": "ó",
+					"timestamps": {
+						"from": "00:00:04,060",
+						"to": "00:00:04,160"
+					},
+					"offsets": {
+						"from": 4060,
+						"to": 4160
+					},
+					"id": 812,
+					"p": 0.999333,
+					"t_dtw": 418
+				},
+				{
+					"text": " 43",
+					"timestamps": {
+						"from": "00:00:04,280",
+						"to": "00:00:04,710"
+					},
+					"offsets": {
+						"from": 4280,
+						"to": 4710
+					},
+					"id": 17914,
+					"p": 0.766612,
+					"t_dtw": 492
+				},
+				{
+					"text": " millones",
+					"timestamps": {
+						"from": "00:00:04,710",
+						"to": "00:00:05,390"
+					},
+					"offsets": {
+						"from": 4710,
+						"to": 5390
+					},
+					"id": 22416,
+					"p": 0.743824,
+					"t_dtw": 546
+				},
+				{
+					"text": " 900",
+					"timestamps": {
+						"from": "00:00:05,390",
+						"to": "00:00:06,180"
+					},
+					"offsets": {
+						"from": 5390,
+						"to": 6180
+					},
+					"id": 22016,
+					"p": 0.997095,
+					"t_dtw": 616
+				},
+				{
+					"text": " mil",
+					"timestamps": {
+						"from": "00:00:06,180",
+						"to": "00:00:06,520"
+					},
+					"offsets": {
+						"from": 6180,
+						"to": 6520
+					},
+					"id": 1962,
+					"p": 0.979407,
+					"t_dtw": 646
+				},
+				{
+					"text": " pesos",
+					"timestamps": {
+						"from": "00:00:06,520",
+						"to": "00:00:06,710"
+					},
+					"offsets": {
+						"from": 6520,
+						"to": 6710
+					},
+					"id": 33204,
+					"p": 0.980305,
+					"t_dtw": 682
+				},
+				{
+					"text": ".",
+					"timestamps": {
+						"from": "00:00:06,710",
+						"to": "00:00:06,840"
+					},
+					"offsets": {
+						"from": 6710,
+						"to": 6840
+					},
+					"id": 13,
+					"p": 0.988759,
+					"t_dtw": 682
+				},
+				{
+					"text": "[_TT_342]",
+					"timestamps": {
+						"from": "00:00:06,840",
+						"to": "00:00:06,840"
+					},
+					"offsets": {
+						"from": 6840,
+						"to": 6840
+					},
+					"id": 50707,
+					"p": 0.428216,
+					"t_dtw": -1
+				}
+			]
+		}
+	]
+}

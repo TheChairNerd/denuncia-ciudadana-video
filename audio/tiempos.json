@@ -1,0 +1,289 @@
+[
+ {
+  "archivo": "00_gancho.wav",
+  "diapositiva": null,
+  "inicio": 0,
+  "duracion": 5.89,
+  "frases": [
+   {
+    "texto": "Esta oferta era quince millones de pesos más barata...",
+    "en_clip": 0,
+    "en_total": 0
+   },
+   {
+    "texto": "y ni siquiera la evaluaron.",
+    "en_clip": 3.89,
+    "en_total": 3.89
+   }
+  ]
+ },
+ {
+  "archivo": "01_apertura.wav",
+  "diapositiva": 1,
+  "inicio": 5.89,
+  "duracion": 12.52,
+  "frases": [
+   {
+    "texto": "En Segovia, una empresa ofreció ayudas técnicas para personas con discapacidad por poco más de treinta y tres millones de pesos.",
+    "en_clip": 0,
+    "en_total": 5.89
+   },
+   {
+    "texto": "Se aceptó otra oferta...",
+    "en_clip": 7.91,
+    "en_total": 13.8
+   },
+   {
+    "texto": "por casi cuarenta y nueve millones.",
+    "en_clip": 9.89,
+    "en_total": 15.78
+   }
+  ]
+ },
+ {
+  "archivo": "02_dos-ofertas.wav",
+  "diapositiva": 2,
+  "inicio": 18.4,
+  "duracion": 17.18,
+  "frases": [
+   {
+    "texto": "La oferta aceptada:",
+    "en_clip": 0.05,
+    "en_total": 18.46
+   },
+   {
+    "texto": "cuarenta y ocho millones novecientos cuarenta y dos mil ciento dos pesos.",
+    "en_clip": 1.45,
+    "en_total": 19.85
+   },
+   {
+    "texto": "La de Hospimédicos Medellín:",
+    "en_clip": 5.72,
+    "en_total": 24.12
+   },
+   {
+    "texto": "treinta y tres millones cuatrocientos cuarenta y tres mil novecientos pesos.",
+    "en_clip": 7.53,
+    "en_total": 25.93
+   },
+   {
+    "texto": "La diferencia:",
+    "en_clip": 11.75,
+    "en_total": 30.15
+   },
+   {
+    "texto": "quince millones cuatrocientos noventa y ocho mil doscientos dos pesos.",
+    "en_clip": 12.87,
+    "en_total": 31.28
+   }
+  ]
+ },
+ {
+  "archivo": "03_tercera-oferta.wav",
+  "diapositiva": 3,
+  "inicio": 35.58,
+  "duracion": 7.39,
+  "frases": [
+   {
+    "texto": "Hubo una tercera oferta.",
+    "en_clip": 0.03,
+    "en_total": 35.61
+   },
+   {
+    "texto": "La Fundación Ángeles Inquietos declaró cuarenta y tres millones novecientos mil pesos.",
+    "en_clip": 1.76,
+    "en_total": 37.34
+   }
+  ]
+ },
+ {
+  "archivo": "04_mercado-nacional.wav",
+  "diapositiva": 4,
+  "inicio": 42.97,
+  "duracion": 9.33,
+  "frases": [
+   {
+    "texto": "El seis de noviembre, el estudio de la propia Alcaldía reconoció un mercado activo y competitivo,",
+    "en_clip": 0.04,
+    "en_total": 43.01
+   },
+   {
+    "texto": "con proveedores idóneos a nivel regional y nacional.",
+    "en_clip": 5.98,
+    "en_total": 48.95
+   }
+  ]
+ },
+ {
+  "archivo": "05_limitacion-segovia.wav",
+  "diapositiva": 5,
+  "inicio": 52.3,
+  "duracion": 5.36,
+  "frases": [
+   {
+    "texto": "Doce días después, la convocatoria quedó limitada a mipymes con domicilio en Segovia.",
+    "en_clip": 0.04,
+    "en_total": 52.33
+   }
+  ]
+ },
+ {
+  "archivo": "06_comite.wav",
+  "diapositiva": 6,
+  "inicio": 57.65,
+  "duracion": 11.67,
+  "frases": [
+   {
+    "texto": "El comité concluyó que la Fundación y Hospimédicos no acreditaron ese domicilio.",
+    "en_clip": 0.04,
+    "en_total": 57.7
+   },
+   {
+    "texto": "Por eso no verificó sus demás requisitos habilitantes, ni evaluó los factores de ponderación de esas ofertas.",
+    "en_clip": 5.17,
+    "en_total": 62.83
+   }
+  ]
+ },
+ {
+  "archivo": "07_cotizaciones.wav",
+  "diapositiva": 7,
+  "inicio": 69.33,
+  "duracion": 9.37,
+  "frases": [
+   {
+    "texto": "El estudio del sector registra tres cotizaciones de referencia.",
+    "en_clip": 0.02,
+    "en_total": 69.34
+   },
+   {
+    "texto": "¿La diferencia entre la mayor y la menor?",
+    "en_clip": 4.02,
+    "en_total": 73.34
+   },
+   {
+    "texto": "Apenas treinta y ocho mil quinientos pesos.",
+    "en_clip": 6.45,
+    "en_total": 75.78
+   }
+  ]
+ },
+ {
+  "archivo": "08_quince-precios.wav",
+  "diapositiva": 8,
+  "inicio": 78.69,
+  "duracion": 8.1,
+  "frases": [
+   {
+    "texto": "Y hay más.",
+    "en_clip": 0.12,
+    "en_total": 78.81
+   },
+   {
+    "texto": "Los quince precios unitarios de la oferta aceptada coinciden con los del presupuesto oficial.",
+    "en_clip": 1.13,
+    "en_total": 79.82
+   },
+   {
+    "texto": "Quince de quince.",
+    "en_clip": 6.5,
+    "en_total": 85.19
+   }
+  ]
+ },
+ {
+  "archivo": "09_contrato-2025.wav",
+  "diapositiva": 9,
+  "inicio": 86.79,
+  "duracion": 10.32,
+  "frases": [
+   {
+    "texto": "En dos mil veinticinco, Segovia adjudicó otro contrato de ayudas técnicas al mismo proveedor,",
+    "en_clip": 0.11,
+    "en_total": 86.9
+   },
+   {
+    "texto": "por ciento cuarenta y nueve millones cuarenta y cuatro mil quinientos pesos.",
+    "en_clip": 6.13,
+    "en_total": 92.93
+   }
+  ]
+ },
+ {
+  "archivo": "10_empresa-medellin.wav",
+  "diapositiva": 10,
+  "inicio": 97.11,
+  "duracion": 5.83,
+  "frases": [
+   {
+    "texto": "En ese proceso también se descartó a una empresa domiciliada en Medellín, por la limitación municipal.",
+    "en_clip": 0.03,
+    "en_total": 97.14
+   }
+  ]
+ },
+ {
+  "archivo": "11_acta-cero-pagado.wav",
+  "diapositiva": 11,
+  "inicio": 102.94,
+  "duracion": 12.05,
+  "frases": [
+   {
+    "texto": "El acta de terminación del contrato afirma que las ayudas fueron recibidas a entera satisfacción.",
+    "en_clip": 0.04,
+    "en_total": 102.98
+   },
+   {
+    "texto": "Al veintitrés de diciembre, registraba cero pesos pagados...",
+    "en_clip": 5.8,
+    "en_total": 108.74
+   },
+   {
+    "texto": "y el valor completo por pagar.",
+    "en_clip": 9.98,
+    "en_total": 112.92
+   }
+  ]
+ },
+ {
+  "archivo": "12_contrato-0008-0041.wav",
+  "diapositiva": 12,
+  "inicio": 114.99,
+  "duracion": 8.8,
+  "frases": [
+   {
+    "texto": "Y una cláusula de esa misma acta menciona el contrato cero cero cero ocho,",
+    "en_clip": 0.03,
+    "en_total": 115.02
+   },
+   {
+    "texto": "aunque el encabezado identifica el cero cero cuarenta y uno.",
+    "en_clip": 5.03,
+    "en_total": 120.02
+   }
+  ]
+ },
+ {
+  "archivo": "13_cierre.wav",
+  "diapositiva": 13,
+  "inicio": 123.79,
+  "duracion": 8.14,
+  "frases": [
+   {
+    "texto": "Las personas con discapacidad de Segovia merecen ayudas adecuadas,",
+    "en_clip": 0.04,
+    "en_total": 123.83
+   },
+   {
+    "texto": "entregas verificables y cuentas claras.",
+    "en_clip": 4.25,
+    "en_total": 128.03
+   },
+   {
+    "texto": "Juan Mira.",
+    "en_clip": 7.32,
+    "en_total": 131.11
+   }
+  ]
+ }
+]
